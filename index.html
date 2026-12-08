@@ -1,4 +1,4 @@
-Fast Notepad
+﻿Fast Notepad
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -140,7 +140,9 @@ h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin:10px 0 14px}
 @keyframes floaty{from{transform:translateY(-7px) rotate(-4deg)}to{transform:translateY(9px) rotate(5deg)}}
 .doodle svg{width:100%;height:100%;stroke-linecap:round;stroke-linejoin:round;fill:none;animation:floaty 9s ease-in-out infinite alternate}
 .nb-wrap{position:relative}
-.nb-wrap::before{content:'';position:absolute;inset:12px -10px -10px 14px;background:var(--card-2);border:1px solid #E4DCC8;border-radius:8px;rotate:1.6deg;z-index:0}
+.nb-sheet{position:relative}
+.nb-sheet::before{content:'';position:absolute;inset:12px -10px -10px 14px;background:var(--card-2);border:1px solid #E4DCC8;border-radius:8px;rotate:1.6deg;z-index:0}
+.nb-actions,.nb-caption{position:relative;z-index:2}border:1px solid #E4DCC8;border-radius:8px;rotate:1.6deg;z-index:0}
 .notebook{position:relative;z-index:1;background:var(--card);border:1px solid #E4DCC8;border-radius:8px;box-shadow:0 30px 60px -25px rgba(23,37,92,.42);rotate:-1.4deg;padding:20px 22px 92px 64px}
 .notebook::before{content:'';position:absolute;top:0;bottom:0;left:46px;width:6px;border-left:2px solid rgba(224,49,49,.5);border-right:1px solid rgba(224,49,49,.32)}
 .tape{position:absolute;width:92px;height:26px;background:rgba(255,197,61,.65);border-left:1px dashed rgba(158,120,20,.4);border-right:1px dashed rgba(158,120,20,.4);z-index:3}
@@ -650,7 +652,7 @@ footer h4{font-family:var(--font-d);font-weight:700;font-size:13px;letter-spacin
       </div>
 
       <div class="nb-wrap h-stag" style="--d:.55s">
-        <div class="notebook" id="notebook">
+        <div class="nb-sheet"><div class="notebook" id="notebook">
           <span class="tape tape-l" aria-hidden="true"></span>
           <span class="tape tape-r" aria-hidden="true"></span>
           <div class="nb-head"><span>Домашняя работа</span><small id="heroDate">8 декабря</small></div>
@@ -665,7 +667,7 @@ footer h4{font-family:var(--font-d);font-weight:700;font-size:13px;letter-spacin
             <span class="grade-stamp"><svg viewBox="0 0 76 66"><ellipse cx="38" cy="33" rx="33" ry="27"/></svg><span>5</span></span>
           </div>
           <div id="confettiHost" aria-hidden="true"></div>
-        </div>
+        </div></div>
         <div class="nb-actions">
           <button class="btn btn-red" id="checkBtn" type="button">
             <svg viewBox="0 0 24 24"><use href="#i-pen"/></svg>
