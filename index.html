@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Анастасия — репетитор по математике и русскому языку для 1–4 классов. Архангельск, ул. Серафимовича, 13. Бесплатная диагностика.">
+<meta name="description" content="Анастасия Александровна — репетитор по математике и русскому для 1–4 классов и подготовка к школе для дошкольников. Архангельск, ул. Серафимовича, 13. Диагностика 500 ₽.">
 <meta name="theme-color" content="#FAF3E4">
 <title>На пятёрку — математика и русский, 1–4 классы · Архангельск</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -12,20 +12,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800;900&family=Nunito:wght@400;600;700;800&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#FAF3E4; --card:#FFFDF7; --card-2:#FFF9EA;
-  --ink:#20306B; --blue:#2B4FD8; --blue-deep:#17255C; --blue-night:#111C46;
-  --red:#E03131; --red-ink:#B72222; --red-deep:#9E1B1B;
-  --amber:#FFC53D; --amber-soft:#FFE9B8;
-  --green:#2E9E5B; --green-ink:#1F7A44;
-  --sky:#38A7E8; --sky-ink:#1B7FC4; --pink:#F0619E;
-  --fir:#1D5C43; --fir-deep:#123B2C; --fir-light:#4CAF7D;
-  --ice:#BFE3F5; --ice-soft:#EAF4FB; --gold:#FFD86B;
-  --text:#2B3050; --muted:#6E7390;
-  --line:rgba(32,48,107,.16); --rule:rgba(56,120,220,.28);
-  --shadow-ink:#1B2B6B;
-  --font-d:'Rubik',system-ui,'Segoe UI',sans-serif;
-  --font-b:'Nunito',system-ui,'Segoe UI',sans-serif;
-  --font-h:'Caveat','Segoe Print','Comic Sans MS',cursive;
+--paper:#FAF3E4; --card:#FFFDF7; --card-2:#FFF9EA;
+--ink:#20306B; --blue:#2B4FD8; --blue-deep:#17255C; --blue-night:#111C46;
+--red:#E03131; --red-ink:#B72222; --red-deep:#9E1B1B;
+--amber:#FFC53D; --amber-soft:#FFE9B8;
+--green:#2E9E5B; --green-ink:#1F7A44;
+--sky:#38A7E8; --sky-ink:#1B7FC4; --pink:#F0619E;
+--fir:#1D5C43; --fir-deep:#123B2C; --fir-light:#4CAF7D;
+--ice:#BFE3F5; --ice-soft:#EAF4FB; --gold:#FFD86B;
+--text:#2B3050; --muted:#6E7390;
+--line:rgba(32,48,107,.16); --rule:rgba(56,120,220,.28);
+--shadow-ink:#1B2B6B;
+--font-d:'Rubik',system-ui,'Segoe UI',sans-serif;
+--font-b:'Nunito',system-ui,'Segoe UI',sans-serif;
+--font-h:'Caveat','Segoe Print','Comic Sans MS',cursive;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scrollbar-color:var(--blue) var(--paper);scrollbar-width:thin}
@@ -243,6 +243,7 @@ h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin:10px 0 14px}
 .class-chip:hover{transform:translate(-1px,-2px);box-shadow:4px 6px 0 var(--shadow-ink)}
 .class-chip.active{background:var(--blue);color:#fff;rotate:-2deg;box-shadow:3px 4px 0 var(--blue-deep)}
 .class-chip.active small{color:rgba(255,255,255,.85)}
+.chip-pre{width:88px}
 .prog-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .prog-card{overflow:hidden}
 .prog-head{display:flex;align-items:center;gap:14px;padding:20px 24px;border-bottom:2px solid var(--ink)}
@@ -310,6 +311,12 @@ h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin:10px 0 14px}
 .blend-bar{height:8px;border-radius:6px;background:rgba(255,197,61,.5);border:1.5px solid var(--line);margin-top:12px;overflow:hidden}
 #blendFill{height:100%;background:var(--blue);border-radius:6px;transition:width .2s ease}
 #blendPhrase{font-family:var(--font-h);font-size:21px;color:var(--red-ink);margin-top:12px;min-height:30px;rotate:-.4deg}
+/* ПАРТНЁР */
+.partners-strip{margin-top:22px;padding:20px 24px;display:flex;align-items:center;gap:18px;rotate:.5deg;flex-wrap:wrap}
+.partners-strip .flamingo{width:56px;height:56px;flex:none}
+.ps-txt{flex:1;min-width:220px}
+.ps-txt b{font-family:var(--font-d);font-size:15.5px;color:var(--blue-deep);display:block;margin-bottom:2px}
+.ps-txt span{font-size:13.5px;color:var(--muted);line-height:1.5;display:block}
 #reviews .blob-a{width:420px;height:420px;background:rgba(255,197,61,.26);top:-40px;right:-120px}
 #reviews .blob-b{width:360px;height:360px;background:rgba(240,97,158,.14);bottom:-60px;left:-120px;animation-delay:-14s}
 .results-grid{display:grid;grid-template-columns:400px 1fr;gap:26px;margin-bottom:44px;align-items:stretch}
@@ -399,6 +406,17 @@ h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin:10px 0 14px}
 /* ФОРМАТЫ */
 #price .blob-a{width:400px;height:400px;background:rgba(240,97,158,.13);top:0;left:-130px}
 #price .blob-b{width:380px;height:380px;background:rgba(56,167,232,.16);bottom:-60px;right:-110px;animation-delay:-7s}
+.diag-offer{margin-bottom:26px;padding:26px 28px;background:var(--card-2);border-color:var(--red-deep);box-shadow:5px 6px 0 var(--red-deep);rotate:-.4deg;display:grid;grid-template-columns:1fr auto;gap:8px 28px;align-items:start}
+.do-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.do-head h3{font-size:22px;font-weight:800}
+.do-price{font-family:var(--font-d);font-weight:900;font-size:34px;color:var(--red);line-height:1}
+.do-price small{font-size:14px;color:var(--muted);font-weight:700}
+.diag-offer p{font-size:15px;color:var(--text);margin:10px 0 14px;max-width:760px}
+.diag-offer ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;font-weight:700;color:var(--green-ink)}
+.diag-offer li{display:flex;gap:8px;align-items:center}
+.diag-offer li .li-check{margin-top:0}
+.do-side{display:grid;gap:12px;justify-items:end;align-content:start}
+.do-hand{font-family:var(--font-h);font-size:19px;color:var(--red-ink);rotate:-1deg;text-align:right;max-width:220px;line-height:1.3}
 .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
 .price-card{padding:28px 26px;display:flex;flex-direction:column;position:relative;transition:transform .22s ease}
 .price-card:hover{transform:translateY(-6px)}
@@ -512,67 +530,71 @@ footer h4{font-family:var(--font-d);font-weight:700;font-size:13px;letter-spacin
 #toast.show{opacity:1;translate:-50% 0}
 /* АДАПТИВ */
 @media (max-width:1080px){
-  .help-grid{grid-template-columns:1fr 1fr}
-  .results-grid{grid-template-columns:1fr}
-  .stats-row{grid-template-columns:repeat(3,1fr)}
-  .stat{flex-direction:column;align-items:flex-start;gap:8px}
-  .diary-card{grid-template-columns:320px 1fr;gap:24px}
+.help-grid{grid-template-columns:1fr 1fr}
+.results-grid{grid-template-columns:1fr}
+.stats-row{grid-template-columns:repeat(3,1fr)}
+.stat{flex-direction:column;align-items:flex-start;gap:8px}
+.diary-card{grid-template-columns:320px 1fr;gap:24px}
 }
 @media (max-width:980px){
-  #mainNav{position:fixed;top:74px;left:0;right:0;background:var(--card);border-bottom:2px solid var(--ink);flex-direction:column;padding:14px 24px 20px;gap:2px;display:none;box-shadow:0 24px 40px -20px rgba(23,37,92,.4)}
-  #mainNav.open{display:flex}
-  .nav-link{font-size:17px;padding:12px 10px}
-  #navToggle{display:block}
-  .header-cta{margin-left:auto}
-  #soundToggle{margin-left:0}
-  .hero-grid{grid-template-columns:1fr;gap:60px}
-  .nb-wrap{max-width:480px;margin:0 auto;width:100%}
-  .method-grid{grid-template-columns:1fr}
-  .method-aside{position:static;max-width:480px}
-  .contact-grid{grid-template-columns:1fr;gap:40px}
-  .price-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto}
-  .price-card.featured{order:-1}
-  .foot-grid{grid-template-columns:1fr 1fr}
-  .diary-card{grid-template-columns:1fr}
-  .dphotos{max-width:420px;margin:0 auto;width:100%}
-  .winter-grid{grid-template-columns:1fr;gap:40px}
-  .ny-photo{max-width:320px;margin:0 auto}
+#mainNav{position:fixed;top:74px;left:0;right:0;background:var(--card);border-bottom:2px solid var(--ink);flex-direction:column;padding:14px 24px 20px;gap:2px;display:none;box-shadow:0 24px 40px -20px rgba(23,37,92,.4)}
+#mainNav.open{display:flex}
+.nav-link{font-size:17px;padding:12px 10px}
+#navToggle{display:block}
+.header-cta{margin-left:auto}
+#soundToggle{margin-left:0}
+.hero-grid{grid-template-columns:1fr;gap:60px}
+.nb-wrap{max-width:480px;margin:0 auto;width:100%}
+.method-grid{grid-template-columns:1fr}
+.method-aside{position:static;max-width:480px}
+.contact-grid{grid-template-columns:1fr;gap:40px}
+.price-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto}
+.price-card.featured{order:-1}
+.foot-grid{grid-template-columns:1fr 1fr}
+.diary-card{grid-template-columns:1fr}
+.dphotos{max-width:420px;margin:0 auto;width:100%}
+.winter-grid{grid-template-columns:1fr;gap:40px}
+.ny-photo{max-width:320px;margin:0 auto}
+.diag-offer{grid-template-columns:1fr}
+.do-side{justify-items:start}
+.do-hand{text-align:left}
 }
 @media (max-width:880px){.prog-grid{grid-template-columns:1fr}}
 @media (max-width:640px){
-  body{font-size:16px}
-  .section{padding:68px 0}
-  #hero{padding:140px 0 60px}
-  .garland{top:66px;height:64px}
-  .header-in{height:66px;gap:12px}
-  #mainNav{top:66px}
-  .brand-sub{display:none}
-  .ny-badge{display:none}
-  .header-cta .btn{padding:10px 14px;font-size:13.5px}
-  .header-cta .btn svg{display:none}
-  .help-grid{grid-template-columns:1fr}
-  .stats-row{grid-template-columns:1fr}
-  .stat{flex-direction:row;align-items:center}
-  .blend-cols{grid-template-columns:1fr}
-  .f-row{grid-template-columns:1fr}
-  .notebook{padding-left:56px}
-  .notebook::before{left:40px}
-  .doodle.hide-m{display:none}
-  .rev-card{padding:22px 20px}
-  .rev-child{display:none}
-  .diary-card{padding:22px 18px}
-  .foot-grid{grid-template-columns:1fr}
-  .share-btns{margin-left:0}
-  #formCard{padding:24px 18px}
-  .form-inner{padding-left:14px}
-  #formCard::before{left:18px}
+body{font-size:16px}
+.section{padding:68px 0}
+#hero{padding:140px 0 60px}
+.garland{top:66px;height:64px}
+.header-in{height:66px;gap:12px}
+#mainNav{top:66px}
+.brand-sub{display:none}
+.ny-badge{display:none}
+.header-cta .btn{padding:10px 14px;font-size:13.5px}
+.header-cta .btn svg{display:none}
+.help-grid{grid-template-columns:1fr}
+.stats-row{grid-template-columns:1fr}
+.stat{flex-direction:row;align-items:center}
+.blend-cols{grid-template-columns:1fr}
+.f-row{grid-template-columns:1fr}
+.notebook{padding-left:56px}
+.notebook::before{left:40px}
+.doodle.hide-m{display:none}
+.rev-card{padding:22px 20px}
+.rev-child{display:none}
+.diary-card{padding:22px 18px}
+.foot-grid{grid-template-columns:1fr}
+.share-btns{margin-left:0}
+#formCard{padding:24px 18px}
+.form-inner{padding-left:14px}
+#formCard::before{left:18px}
+.diag-offer{padding:22px 18px}
 }
 @media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;transition-delay:0s !important}
-  .h-stag{animation:none;opacity:1;transform:none}
-  .reveal{opacity:1;transform:none}
-  .ticker-track{animation:none}
+html{scroll-behavior:auto}
+*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;transition-delay:0s !important}
+.h-stag{animation:none;opacity:1;transform:none}
+.reveal{opacity:1;transform:none}
+.ticker-track{animation:none}
 }
 </style>
 <noscript><style>.reveal,.h-stag{opacity:1!important;transform:none!important;animation:none!important}.mark{background-size:100% 74%!important}.circled ellipse{stroke-dashoffset:0!important}</style></noscript>
@@ -591,732 +613,755 @@ footer h4{font-family:var(--font-d);font-weight:700;font-size:13px;letter-spacin
 </defs></svg>
 <div class="grain" aria-hidden="true"></div>
 <canvas id="snowCanvas" aria-hidden="true"></canvas>
-
 <header id="siteHeader">
-  <div class="header-in">
-    <a class="brand" href="#hero" aria-label="На пятёрку — на главную">
-      <span id="logoMark" title="Пятёрка!">
-        <svg viewBox="0 0 46 46" aria-hidden="true"><ellipse cx="23" cy="23" rx="19" ry="17" fill="none" stroke="#E03131" stroke-width="3" transform="rotate(-8 23 23)"/><text x="23" y="32" font-family="Caveat,cursive" font-weight="700" font-size="28" fill="#E03131" text-anchor="middle">5</text></svg>
-      </span>
-      <span class="brand-txt">
-        <span class="brand-name">на пятёрку</span><br>
-        <span class="brand-sub">Анастасия · репетитор 1–4 класс</span>
-      </span>
-    </a>
-    <nav id="mainNav" aria-label="Основная навигация">
-      <a class="nav-link" data-spy="programs" href="#programs">Программы</a>
-      <a class="nav-link" data-spy="method" href="#method">Как проходит</a>
-      <a class="nav-link" data-spy="reviews" href="#reviews">Отзывы</a>
-      <a class="nav-link" data-spy="diary" href="#diary">Дневник</a>
-      <a class="nav-link" data-spy="price" href="#price">Форматы</a>
-      <a class="nav-link" data-spy="faq" href="#faq">Вопросы</a>
-      <a class="nav-link" data-spy="contact" href="#contact">Контакты</a>
-    </nav>
-    <span class="header-cta"><a class="btn btn-red btn-sm" href="#contact"><svg viewBox="0 0 24 24"><use href="#i-pen"/></svg>Записаться</a></span>
-    <button id="soundToggle" type="button" aria-pressed="true" title="Звук включён — выключить">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path class="sp-fill" d="M4 9.5v5h3.5L13 19V5L7.5 9.5H4z"/>
-        <g id="soundWaves"><path d="M16 9.2c1.4 1.5 1.4 4.1 0 5.6"/><path d="M18.6 6.8c2.7 2.9 2.7 7.5 0 10.4"/></g>
-        <path id="soundSlash" d="M16.5 9.5l5 5m0-5l-5 5"/>
-      </svg>
-    </button>
-    <button id="navToggle" type="button" aria-expanded="false" aria-label="Меню"><span></span><span></span><span></span></button>
-  </div>
-  <div id="scrollProgress" aria-hidden="true"></div>
+<div class="header-in">
+<a class="brand" href="#hero" aria-label="На пятёрку — на главную">
+<span id="logoMark" title="Пятёрка!">
+<svg viewBox="0 0 46 46" aria-hidden="true"><ellipse cx="23" cy="23" rx="19" ry="17" fill="none" stroke="#E03131" stroke-width="3" transform="rotate(-8 23 23)"/><text x="23" y="32" font-family="Caveat,cursive" font-weight="700" font-size="28" fill="#E03131" text-anchor="middle">5</text></svg>
+</span>
+<span class="brand-txt">
+<span class="brand-name">на пятёрку</span><br>
+<span class="brand-sub">Анастасия Александровна · репетитор</span>
+</span>
+</a>
+<nav id="mainNav" aria-label="Основная навигация">
+<a class="nav-link" data-spy="programs" href="#programs">Программы</a>
+<a class="nav-link" data-spy="method" href="#method">Как проходит</a>
+<a class="nav-link" data-spy="reviews" href="#reviews">Отзывы</a>
+<a class="nav-link" data-spy="diary" href="#diary">Дневник</a>
+<a class="nav-link" data-spy="price" href="#price">Форматы</a>
+<a class="nav-link" data-spy="faq" href="#faq">Вопросы</a>
+<a class="nav-link" data-spy="contact" href="#contact">Контакты</a>
+</nav>
+<span class="header-cta"><a class="btn btn-red btn-sm" href="#contact"><svg viewBox="0 0 24 24"><use href="#i-pen"/></svg>Записаться</a></span>
+<button id="soundToggle" type="button" aria-pressed="true" title="Звук включён — выключить">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<path class="sp-fill" d="M4 9.5v5h3.5L13 19V5L7.5 9.5H4z"/>
+<g id="soundWaves"><path d="M16 9.2c1.4 1.5 1.4 4.1 0 5.6"/><path d="M18.6 6.8c2.7 2.9 2.7 7.5 0 10.4"/></g>
+<path id="soundSlash" d="M16.5 9.5l5 5m0-5l-5 5"/>
+</svg>
+</button>
+<button id="navToggle" type="button" aria-expanded="false" aria-label="Меню"><span></span><span></span><span></span></button>
+</div>
+<div id="scrollProgress" aria-hidden="true"></div>
 </header>
-
 <section id="hero">
-  <div class="garland" aria-hidden="true"><svg id="garlandSvg" viewBox="0 0 1200 84" preserveAspectRatio="none"></svg></div>
-  <span class="doodle" data-depth="1.4" style="top:18%;left:4%;width:44px;height:44px" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="#E03131" stroke-width="2.6"><path d="M12 4v16M4 12h16"/></svg></span>
-  <span class="doodle hide-m" data-depth="0.8" style="top:12%;right:8%" aria-hidden="true"><span class="doodle-in" style="font-size:44px;color:#2B4FD8;opacity:.55">Аа</span></span>
-  <span class="doodle" data-depth="1.1" style="bottom:14%;left:44%" aria-hidden="true"><span class="doodle-in" style="font-size:34px;color:#F0619E;opacity:.6;animation-delay:-3s">2+2</span></span>
-  <span class="doodle hide-m" data-depth="1.7" style="top:54%;left:2%;width:36px;height:36px" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="#FFC53D" stroke-width="2.4" style="animation-delay:-4s"><path d="M12 2.5l2.6 6 6.5.5-5 4.3 1.6 6.4-5.7-3.5-5.7 3.5 1.6-6.4-5-4.3 6.5-.5z"/></svg></span>
-  <span class="doodle hide-m" data-depth="0.6" style="bottom:8%;right:4%" aria-hidden="true"><span class="doodle-in" style="font-size:38px;color:#2E9E5B;opacity:.5;animation-delay:-2s">Бб</span></span>
-
-  <div class="container">
-    <div class="hero-grid">
-      <div>
-        <span class="h-stag" style="--d:.05s"><span class="hero-badge"><svg viewBox="0 0 24 24"><use href="#i-pen"/></svg>Репетитор начальных классов · Архангельск</span><span class="ny-badge">❄ новогоднее издание</span></span>
-        <h1 class="h-stag" style="--d:.15s">Домашка — <span class="mark">без слёз</span>.<br>Оценки — <span class="circled">на радость<svg viewBox="0 0 220 70" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="110" cy="35" rx="103" ry="27"/></svg></span>.</h1>
-        <p class="hero-lead h-stag" style="--d:.28s">Меня зовут <b>Анастасия</b>. Помогаю ученикам <b>1–4 классов</b> подружиться с математикой и русским языком — спокойно, понятно и в темпе ребёнка.</p>
-        <div class="trust-row h-stag" style="--d:.38s">
-          <span class="trust"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/><path d="M12 4v3"/></svg>Опыт в государственной и частной школе</span>
-          <span class="trust"><svg viewBox="0 0 24 24"><path d="M12 6c-2-1.8-5.5-1.8-8 0v13c2.5-1.8 6-1.8 8 0 2-1.8 5.5-1.8 8 0V6c-2.5-1.8-6-1.8-8 0z"/><path d="M12 6v13"/></svg>Советские и современные методики</span>
-        </div>
-        <div class="hero-ctas h-stag" style="--d:.48s">
-          <a class="btn btn-primary" href="#contact"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg>Записаться на диагностику</a>
-          <a class="btn" href="#programs">Посмотреть программы</a>
-        </div>
-        <span class="hero-note h-stag" style="--d:.6s">↳ первая встреча — бесплатно, смотрим тетради и знакомимся</span>
-      </div>
-
-      <div class="nb-wrap h-stag" style="--d:.55s">
-        <div class="nb-sheet"><div class="notebook" id="notebook">
-          <span class="tape tape-l" aria-hidden="true"></span>
-          <span class="tape tape-r" aria-hidden="true"></span>
-          <div class="nb-head"><span>Домашняя работа</span><small id="heroDate">8 декабря</small></div>
-          <div class="nb-rows">
-            <div class="nb-row"><span>7 + 5 =</span><span class="ans">11<span class="fix">12</span></span></div>
-            <div class="nb-row"><span>13 − 6 = 7</span><svg class="nb-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
-            <div class="nb-row"><span>к<span class="err">а<span class="fix-o">о</span></span>рова</span></div>
-            <div class="nb-row"><span>жираф</span><svg class="nb-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="margin-note">жи–ши ✓</span></div>
-          </div>
-          <div class="nb-grade" aria-hidden="true">
-            <span class="grade-word">Молодец!</span>
-            <span class="grade-stamp"><svg viewBox="0 0 76 66"><ellipse cx="38" cy="33" rx="33" ry="27"/></svg><span>5</span></span>
-          </div>
-          <div id="confettiHost" aria-hidden="true"></div>
-        </div></div>
-        <div class="nb-actions">
-          <button class="btn btn-red" id="checkBtn" type="button">
-            <svg viewBox="0 0 24 24"><use href="#i-pen"/></svg>
-            <span id="checkBtnLabel">Проверить тетрадь</span>
-          </button>
-          <span class="hand" style="font-size:20px;color:var(--muted);rotate:-2deg">← моей красной ручкой</span>
-        </div>
-        <p class="nb-caption" id="capBefore">Это тетрадь моего ученика. Нажмите — проверю ошибки так же, как на занятии: спокойно и по делу.</p>
-        <p class="nb-caption" id="capAfter" hidden>Ошибка — не страшно, это подсказка: видно, что тренировать. Так мы и работаем ✨ <a href="#contact">Посмотрю тетради вашего ребёнка бесплатно →</a></p>
-      </div>
-    </div>
-  </div>
+<div class="garland" aria-hidden="true"><svg id="garlandSvg" viewBox="0 0 1200 84" preserveAspectRatio="none"></svg></div>
+<span class="doodle" data-depth="1.4" style="top:18%;left:4%;width:44px;height:44px" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="#E03131" stroke-width="2.6"><path d="M12 4v16M4 12h16"/></svg></span>
+<span class="doodle hide-m" data-depth="0.8" style="top:12%;right:8%" aria-hidden="true"><span class="doodle-in" style="font-size:44px;color:#2B4FD8;opacity:.55">Аа</span></span>
+<span class="doodle" data-depth="1.1" style="bottom:14%;left:44%" aria-hidden="true"><span class="doodle-in" style="font-size:34px;color:#F0619E;opacity:.6;animation-delay:-3s">2+2</span></span>
+<span class="doodle hide-m" data-depth="1.7" style="top:54%;left:2%;width:36px;height:36px" aria-hidden="true"><svg viewBox="0 0 24 24" stroke="#FFC53D" stroke-width="2.4" style="animation-delay:-4s"><path d="M12 2.5l2.6 6 6.5.5-5 4.3 1.6 6.4-5.7-3.5-5.7 3.5 1.6-6.4-5-4.3 6.5-.5z"/></svg></span>
+<span class="doodle hide-m" data-depth="0.6" style="bottom:8%;right:4%" aria-hidden="true"><span class="doodle-in" style="font-size:38px;color:#2E9E5B;opacity:.5;animation-delay:-2s">Бб</span></span>
+<div class="container">
+<div class="hero-grid">
+<div>
+<span class="h-stag" style="--d:.05s"><span class="hero-badge"><svg viewBox="0 0 24 24"><use href="#i-pen"/></svg>Репетитор начальных классов · Архангельск</span><span class="ny-badge">❄ новогоднее издание</span></span>
+<h1 class="h-stag" style="--d:.15s">Домашка — <span class="mark">без слёз</span>.<br>Оценки — <span class="circled">на радость<svg viewBox="0 0 220 70" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="110" cy="35" rx="103" ry="27"/></svg></span>.</h1>
+<p class="hero-lead h-stag" style="--d:.28s">Меня зовут <b>Анастасия Александровна</b>. Помогаю ученикам <b>1–4 классов</b> подружиться с математикой и русским языком, а <b>дошкольников</b> готовлю к школе — спокойно, понятно и в темпе ребёнка.</p>
+<div class="trust-row h-stag" style="--d:.38s">
+<span class="trust"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/><path d="M12 4v3"/></svg>Опыт в государственной и частной школе</span>
+<span class="trust"><svg viewBox="0 0 24 24"><path d="M12 6c-2-1.8-5.5-1.8-8 0v13c2.5-1.8 6-1.8 8 0 2-1.8 5.5-1.8 8 0V6c-2.5-1.8-6-1.8-8 0z"/><path d="M12 6v13"/></svg>Советские и современные методики</span>
+</div>
+<div class="hero-ctas h-stag" style="--d:.48s">
+<a class="btn btn-primary" href="#contact"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg>Записаться на диагностику</a>
+<a class="btn" href="#programs">Посмотреть программы</a>
+</div>
+<span class="hero-note h-stag" style="--d:.6s">↳ первая встреча — диагностика 500 ₽: смотрим тетради и составляем план</span>
+</div>
+<div class="nb-wrap h-stag" style="--d:.55s">
+<div class="nb-sheet"><div class="notebook" id="notebook">
+<span class="tape tape-l" aria-hidden="true"></span>
+<span class="tape tape-r" aria-hidden="true"></span>
+<div class="nb-head"><span>Домашняя работа</span><small id="heroDate">9 декабря</small></div>
+<div class="nb-rows">
+<div class="nb-row"><span>7 + 5 =</span><span class="ans">11<span class="fix">12</span></span></div>
+<div class="nb-row"><span>13 − 6 = 7</span><svg class="nb-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
+<div class="nb-row"><span>к<span class="err">а<span class="fix-o">о</span></span>рова</span></div>
+<div class="nb-row"><span>жираф</span><svg class="nb-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="margin-note">жи–ши ✓</span></div>
+</div>
+<div class="nb-grade" aria-hidden="true">
+<span class="grade-word">Молодец!</span>
+<span class="grade-stamp"><svg viewBox="0 0 76 66"><ellipse cx="38" cy="33" rx="33" ry="27"/></svg><span>5</span></span>
+</div>
+<div id="confettiHost" aria-hidden="true"></div>
+</div></div>
+<div class="nb-actions">
+<button class="btn btn-red" id="checkBtn" type="button">
+<svg viewBox="0 0 24 24"><use href="#i-pen"/></svg>
+<span id="checkBtnLabel">Проверить тетрадь</span>
+</button>
+<span class="hand" style="font-size:20px;color:var(--muted);rotate:-2deg">← моей красной ручкой</span>
+</div>
+<p class="nb-caption" id="capBefore">Это тетрадь моего ученика. Нажмите — проверю ошибки так же, как на занятии: спокойно и по делу.</p>
+<p class="nb-caption" id="capAfter" hidden>Ошибка — не страшно, это подсказка: видно, что тренировать. Так мы и работаем ✨ <a href="#contact">Посмотрю тетради вашего ребёнка на диагностике →</a></p>
+</div>
+</div>
+</div>
 </section>
-
 <!-- ЗИМНЯЯ ОТКРЫТКА -->
 <section id="winter">
-  <div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
-  <div class="container">
-    <div class="winter-grid">
-      <figure class="ny-photo reveal">
-        <span class="tape" aria-hidden="true"></span>
-        <div class="ny-frame">
-          <div class="ny-ph" aria-hidden="true">
-            <svg viewBox="0 0 120 120">
-              <circle cx="94" cy="22" r="12" fill="#FFF7DC" stroke="#D9A419" stroke-width="1.5"/>
-              <path d="M60 18l4 9 9 1-6.5 5.5 2 9-8.5-5-8.5 5 2-9L47 28l9-1z" fill="#FFD86B" stroke="#20306B" stroke-width="1.4"/>
-              <path d="M60 34L38 66h12L32 92h16L36 110h48L72 92h16L70 66h12z" fill="#1D5C43" stroke="#123B2C" stroke-width="2"/>
-              <path d="M60 34l-8 12h16zM52 52l-9 14h34l-9-14z" fill="#2E6B52"/>
-              <path d="M40 66h10M70 66h12M34 92h12M74 92h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="52" cy="74" r="3" fill="#E03131"/><circle cx="68" cy="84" r="3" fill="#FFD86B"/><circle cx="58" cy="98" r="3" fill="#7FD4F5"/>
-              <circle cx="20" cy="40" r="2" fill="#BFE3F5"/><circle cx="100" cy="60" r="2" fill="#BFE3F5"/><circle cx="16" cy="86" r="2" fill="#BFE3F5"/><circle cx="104" cy="96" r="2" fill="#BFE3F5"/>
-            </svg>
-            <span>новогоднее фото Анастасии ❄</span>
-          </div>
-          <img src="img/anastasia-ny.jpg" alt="Анастасия в новогоднем образе" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
-        </div>
-        <figcaption>Анастасия · новогоднее настроение ❄</figcaption>
-      </figure>
-      <div class="ny-greet reveal" style="--d:.12s">
-        <svg class="tinsel" style="top:-30px;right:0" viewBox="0 0 70 120" aria-hidden="true"><path d="M10 0q14 30-4 60t8 60" stroke="#FFD86B"/><path d="M34 0q-12 34 6 62t-6 58" stroke="#7FD4F5" style="animation-delay:-1.2s"/><path d="M58 0q10 28-6 58t10 62" stroke="#F0619E" style="animation-delay:-2.2s"/></svg>
-        <span class="eyebrow">❄ зимняя открытка</span>
-        <h2>С наступающим Новым годом!</h2>
-        <p>Скоро Новый год — время, когда даже самые серьёзные задачи решаются чуть легче, если рядом кто-то верит в тебя. Пусть в эту зиму в дневниках будет меньше красных исправлений и больше «я понял!», а дома — тёплые вечера без битвы за домашку.</p>
-        <p>А если хочется подарить ребёнку не только конфеты — подарите ему спокойную уверенность: «у меня получается». Это подарок, который останется с ним надолго.</p>
-        <a class="btn btn-fir" href="#contact"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg>Записаться на диагностику до каникул</a><br>
-        <span class="hand">тихие колокольчики уже звучат — звук можно выключить в шапке 🔔</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="ticker-wrap" aria-hidden="true">
-  <div class="ticker"><div class="ticker-track">
-    <div class="ticker-group"><span>считаем в уме</span><i>★</i><span>пишем грамотно</span><i>★</i><span>решаем задачи</span><i>★</i><span>учим правила играя</span><i>★</i><span>тянем руку на уроке</span><i>★</i><span>понимаем и не боимся</span><i>★</i><span>верим в чудеса</span><i>❄</i></div>
-    <div class="ticker-group"><span>считаем в уме</span><i>★</i><span>пишем грамотно</span><i>★</i><span>решаем задачи</span><i>★</i><span>учим правила играя</span><i>★</i><span>тянем руку на уроке</span><i>★</i><span>понимаем и не боимся</span><i>★</i><span>верим в чудеса</span><i>❄</i></div>
-  </div></div>
+<div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
+<div class="container">
+<div class="winter-grid">
+<figure class="ny-photo reveal">
+<span class="tape" aria-hidden="true"></span>
+<div class="ny-frame">
+<div class="ny-ph" aria-hidden="true">
+<svg viewBox="0 0 120 120">
+<circle cx="94" cy="22" r="12" fill="#FFF7DC" stroke="#D9A419" stroke-width="1.5"/>
+<path d="M60 18l4 9 9 1-6.5 5.5 2 9-8.5-5-8.5 5 2-9L47 28l9-1z" fill="#FFD86B" stroke="#20306B" stroke-width="1.4"/>
+<path d="M60 34L38 66h12L32 92h16L36 110h48L72 92h16L70 66h12z" fill="#1D5C43" stroke="#123B2C" stroke-width="2"/>
+<path d="M60 34l-8 12h16zM52 52l-9 14h34l-9-14z" fill="#2E6B52"/>
+<path d="M40 66h10M70 66h12M34 92h12M74 92h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="52" cy="74" r="3" fill="#E03131"/><circle cx="68" cy="84" r="3" fill="#FFD86B"/><circle cx="58" cy="98" r="3" fill="#7FD4F5"/>
+<circle cx="20" cy="40" r="2" fill="#BFE3F5"/><circle cx="100" cy="60" r="2" fill="#BFE3F5"/><circle cx="16" cy="86" r="2" fill="#BFE3F5"/><circle cx="104" cy="96" r="2" fill="#BFE3F5"/>
+</svg>
+<span>новогоднее фото Анастасии Александровны ❄</span>
 </div>
-
+<img src="img/anastasia-ny.jpg" alt="Анастасия Александровна в новогоднем образе" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()">
+</div>
+<figcaption>Анастасия Александровна · новогоднее настроение ❄</figcaption>
+</figure>
+<div class="ny-greet reveal" style="--d:.12s">
+<svg class="tinsel" style="top:-30px;right:0" viewBox="0 0 70 120" aria-hidden="true"><path d="M10 0q14 30-4 60t8 60" stroke="#FFD86B"/><path d="M34 0q-12 34 6 62t-6 58" stroke="#7FD4F5" style="animation-delay:-1.2s"/><path d="M58 0q10 28-6 58t10 62" stroke="#F0619E" style="animation-delay:-2.2s"/></svg>
+<span class="eyebrow">❄ зимняя открытка</span>
+<h2>С наступающим Новым годом!</h2>
+<p>Скоро Новый год — время, когда даже самые серьёзные задачи решаются чуть легче, если рядом кто-то верит в тебя. Пусть в эту зиму в дневниках будет меньше красных исправлений и больше «я понял!», а дома — тёплые вечера без битвы за домашку.</p>
+<p>А если хочется подарить ребёнку не только конфеты — подарите ему спокойную уверенность: «у меня получается». Это подарок, который останется с ним надолго.</p>
+<a class="btn btn-fir" href="#contact"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg>Записаться на диагностику до каникул</a><br>
+<span class="hand">тихие колокольчики уже звучат — звук можно выключить в шапке 🔔</span>
+</div>
+</div>
+</div>
+</section>
+<div class="ticker-wrap" aria-hidden="true">
+<div class="ticker"><div class="ticker-track">
+<div class="ticker-group"><span>считаем в уме</span><i>★</i><span>пишем грамотно</span><i>★</i><span>решаем задачи</span><i>★</i><span>учим правила играя</span><i>★</i><span>тянем руку на уроке</span><i>★</i><span>понимаем и не боимся</span><i>★</i><span>верим в чудеса</span><i>❄</i></div>
+<div class="ticker-group"><span>считаем в уме</span><i>★</i><span>пишем грамотно</span><i>★</i><span>решаем задачи</span><i>★</i><span>учим правила играя</span><i>★</i><span>тянем руку на уроке</span><i>★</i><span>понимаем и не боимся</span><i>★</i><span>верим в чудеса</span><i>❄</i></div>
+</div></div>
+</div>
 <section id="help" class="section">
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="eyebrow">§ 1 · чем помогу</span>
-      <h2>Помогу вашему ребёнку</h2>
-      <p class="lead">Четыре вещи, ради которых родители приводят детей ко мне. Всё остальное — оценки, скорость, аккуратность — прикладывается.</p>
-    </div>
-    <div class="help-grid">
-      <article class="help-card sticker hc-1 reveal" style="--d:.05s"><span class="tape" aria-hidden="true"></span><span class="help-num">01</span>
-        <span class="help-ico"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg></span>
-        <h3>Улучшить успеваемость</h3>
-        <p>Тройка — не приговор, а подсказка: где-то тема осталась непонятой. Разбираем её до настоящего «я понял!». Оценки подтягиваются за пониманием — без давления и зубрёжки до ночи.</p>
-      </article>
-      <article class="help-card sticker hc-2 reveal" style="--d:.12s"><span class="tape" aria-hidden="true"></span><span class="help-num">02</span>
-        <span class="help-ico"><svg viewBox="0 0 24 24"><path d="M9 4h6v4a2 2 0 104 0v6h-4a2 2 0 100 4H9v-4a2 2 0 11-4 0V8h4V4z"/></svg></span>
-        <h3>Устранить пробелы в знаниях</h3>
-        <p>Найду темы, которые «проскочили» мимо ребёнка, и мы аккуратно закроем их — как пуговки на рубашке, одну за другой.</p>
-      </article>
-      <article class="help-card sticker hc-3 reveal" style="--d:.19s"><span class="tape" aria-hidden="true"></span><span class="help-num">03</span>
-        <span class="help-ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="14" height="18" rx="2"/><path d="M8 8h6M8 12h6M8 16h3"/><path d="M17 15l4-4 2 2-4 4-2.5.5.5-2.5z"/></svg></span>
-        <h3>Справиться со школьными заданиями</h3>
-        <p>Домашка перестанет быть вечерней битвой: ребёнок научится понимать задание и делать его самостоятельно.</p>
-      </article>
-      <article class="help-card sticker hc-4 reveal" style="--d:.26s"><span class="tape" aria-hidden="true"></span><span class="help-num">04</span>
-        <span class="help-ico"><svg viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 013 0V11m0-5.5v-1a1.5 1.5 0 013 0V11m0-4.5a1.5 1.5 0 013 0V13"/><path d="M17 12a1.5 1.5 0 013 1c0 4-2 8-6.5 8S7 18 6 15l-1.6-3.8a1.4 1.4 0 012.5-1.2L8 13"/></svg></span>
-        <h3>Уверенно чувствовать себя в классе</h3>
-        <p>Ребёнок перестанет бояться доски и ошибок. Уверенность — это уже половина оценки, проверено на моих учениках.</p>
-      </article>
-    </div>
-  </div>
+<div class="container">
+<div class="sec-head reveal">
+<span class="eyebrow">§ 1 · чем помогу</span>
+<h2>Помогу вашему ребёнку</h2>
+<p class="lead">Четыре вещи, ради которых родители приводят детей ко мне. Всё остальное — оценки, скорость, аккуратность — прикладывается.</p>
+</div>
+<div class="help-grid">
+<article class="help-card sticker hc-1 reveal" style="--d:.05s"><span class="tape" aria-hidden="true"></span><span class="help-num">01</span>
+<span class="help-ico"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg></span>
+<h3>Улучшить успеваемость</h3>
+<p>Тройка — не приговор, а подсказка: где-то тема осталась непонятой. Разбираем её до настоящего «я понял!». Оценки подтягиваются за пониманием — без давления и зубрёжки до ночи.</p>
+</article>
+<article class="help-card sticker hc-2 reveal" style="--d:.12s"><span class="tape" aria-hidden="true"></span><span class="help-num">02</span>
+<span class="help-ico"><svg viewBox="0 0 24 24"><path d="M9 4h6v4a2 2 0 104 0v6h-4a2 2 0 100 4H9v-4a2 2 0 11-4 0V8h4V4z"/></svg></span>
+<h3>Устранить пробелы в знаниях</h3>
+<p>Найду темы, которые «проскочили» мимо ребёнка, и мы аккуратно закроем их — как пуговки на рубашке, одну за другой.</p>
+</article>
+<article class="help-card sticker hc-3 reveal" style="--d:.19s"><span class="tape" aria-hidden="true"></span><span class="help-num">03</span>
+<span class="help-ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="14" height="18" rx="2"/><path d="M8 8h6M8 12h6M8 16h3"/><path d="M17 15l4-4 2 2-4 4-2.5.5.5-2.5z"/></svg></span>
+<h3>Справиться со школьными заданиями</h3>
+<p>Домашка перестанет быть вечерней битвой: ребёнок научится понимать задание и делать его самостоятельно.</p>
+</article>
+<article class="help-card sticker hc-4 reveal" style="--d:.26s"><span class="tape" aria-hidden="true"></span><span class="help-num">04</span>
+<span class="help-ico"><svg viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 013 0V11m0-5.5v-1a1.5 1.5 0 013 0V11m0-4.5a1.5 1.5 0 013 0V13"/><path d="M17 12a1.5 1.5 0 013 1c0 4-2 8-6.5 8S7 18 6 15l-1.6-3.8a1.4 1.4 0 012.5-1.2L8 13"/></svg></span>
+<h3>Уверенно чувствовать себя в классе</h3>
+<p>Ребёнок перестанет бояться доски и ошибок. Уверенность — это уже половина оценки, проверено на моих учениках.</p>
+</article>
+</div>
+</div>
 </section>
-
 <section id="programs" class="section">
-  <div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
-  <div class="container">
-    <div class="prog-top reveal">
-      <div class="sec-head" style="margin-bottom:0">
-        <span class="eyebrow">§ 2 · программы</span>
-        <h2>Программы по классам</h2>
-        <p class="lead">Выберите класс — покажу, над чем работаем именно сейчас.</p>
-      </div>
-      <div class="class-chips" role="group" aria-label="Выбор класса">
-        <button class="class-chip" data-class="1" type="button" aria-pressed="false">1<small>класс</small></button>
-        <button class="class-chip active" data-class="2" type="button" aria-pressed="true">2<small>класс</small></button>
-        <button class="class-chip" data-class="3" type="button" aria-pressed="false">3<small>класс</small></button>
-        <button class="class-chip" data-class="4" type="button" aria-pressed="false">4<small>класс</small></button>
-      </div>
-    </div>
-    <div class="prog-grid" id="programCards">
-      <article class="prog-card sticker pc-math reveal" style="--d:.08s">
-        <div class="prog-head">
-          <span class="p-ico"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/><path d="M4 4l3 3M20 4l-3 3"/></svg></span>
-          <h3>Математика</h3><span class="class-badge" id="mathClassBadge">2 класс</span>
-        </div>
-        <div class="prog-body">
-          <ul id="mathList">
-            <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Сложение и вычитание в столбик</span></li>
-            <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Таблица умножения: понимаем, а не зубрим</span></li>
-            <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Задачи в два действия</span></li>
-            <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Порядок действий и скобки</span></li>
-          </ul>
-          <p class="prog-out" id="mathOutcome">Счёт становится автоматическим, задачи — понятными.</p>
-        </div>
-      </article>
-      <article class="prog-card sticker pc-rus reveal" style="--d:.16s">
-        <div class="prog-head">
-          <span class="p-ico"><svg viewBox="0 0 24 24"><path d="M5 20L15 4l4 3-10 16-5 1 1-4z"/><path d="M13 7l4 3"/></svg></span>
-          <h3>Русский язык</h3><span class="class-badge" id="rusClassBadge">2 класс</span>
-        </div>
-        <div class="prog-body">
-          <ul id="rusList">
-            <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Безударные гласные в корне: проверяем!</span></li>
-            <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Парные согласные и словарные слова</span></li>
-            <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Главные члены предложения</span></li>
-            <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Текст: заголовок и красная строка</span></li>
-          </ul>
-          <p class="prog-out" id="rusOutcome">Ребёнок пишет грамотнее и видит «опасные места» в словах.</p>
-        </div>
-      </article>
-    </div>
-    <div class="diag-card sticker reveal" style="--d:.1s">
-      <h3>Что даётся трудно?</h3>
-      <p>Отметьте галочками — соберём «карту пробелов», и я принесу её на диагностику. Отмечать можно в нескольких классах сразу.</p>
-      <div id="diagChips"></div>
-      <div class="diag-foot">
-        <span id="diagCount">Пока ничего не отмечено</span>
-        <button class="btn btn-primary btn-sm" id="diagToForm" type="button">В заявку с этой картой →</button>
-      </div>
-    </div>
-  </div>
+<div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
+<div class="container">
+<div class="prog-top reveal">
+<div class="sec-head" style="margin-bottom:0">
+<span class="eyebrow">§ 2 · программы</span>
+<h2>Программы по классам</h2>
+<p class="lead">Выберите класс или подготовку к школе — покажу, над чем работаем именно сейчас.</p>
+</div>
+<div class="class-chips" role="group" aria-label="Выбор класса">
+<button class="class-chip chip-pre" data-class="0" type="button" aria-pressed="false">🎒<small>до школы</small></button>
+<button class="class-chip" data-class="1" type="button" aria-pressed="false">1<small>класс</small></button>
+<button class="class-chip active" data-class="2" type="button" aria-pressed="true">2<small>класс</small></button>
+<button class="class-chip" data-class="3" type="button" aria-pressed="false">3<small>класс</small></button>
+<button class="class-chip" data-class="4" type="button" aria-pressed="false">4<small>класс</small></button>
+</div>
+</div>
+<div class="prog-grid" id="programCards">
+<article class="prog-card sticker pc-math reveal" style="--d:.08s">
+<div class="prog-head">
+<span class="p-ico"><svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/><path d="M4 4l3 3M20 4l-3 3"/></svg></span>
+<h3 id="mathTitle">Математика</h3><span class="class-badge" id="mathClassBadge">2 класс</span>
+</div>
+<div class="prog-body">
+<ul id="mathList">
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Сложение и вычитание в столбик</span></li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Таблица умножения: понимаем, а не зубрим</span></li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Задачи в два действия</span></li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Порядок действий и скобки</span></li>
+</ul>
+<p class="prog-out" id="mathOutcome">Счёт становится автоматическим, задачи — понятными.</p>
+</div>
+</article>
+<article class="prog-card sticker pc-rus reveal" style="--d:.16s">
+<div class="prog-head">
+<span class="p-ico"><svg viewBox="0 0 24 24"><path d="M5 20L15 4l4 3-10 16-5 1 1-4z"/><path d="M13 7l4 3"/></svg></span>
+<h3 id="rusTitle">Русский язык</h3><span class="class-badge" id="rusClassBadge">2 класс</span>
+</div>
+<div class="prog-body">
+<ul id="rusList">
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Безударные гласные в корне: проверяем!</span></li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Парные согласные и словарные слова</span></li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Главные члены предложения</span></li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>Текст: заголовок и красная строка</span></li>
+</ul>
+<p class="prog-out" id="rusOutcome">Ребёнок пишет грамотнее и видит «опасные места» в словах.</p>
+</div>
+</article>
+</div>
+<div class="diag-card sticker reveal" style="--d:.1s">
+<h3>Что даётся трудно?</h3>
+<p>Отметьте галочками — соберём «карту пробелов», и я принесу её на диагностику. Отмечать можно в нескольких классах сразу.</p>
+<div id="diagChips"></div>
+<div class="diag-foot">
+<span id="diagCount">Пока ничего не отмечено</span>
+<button class="btn btn-primary btn-sm" id="diagToForm" type="button">В заявку с этой картой →</button>
+</div>
+</div>
+</div>
 </section>
-
 <section id="method" class="section">
-  <div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="eyebrow">§ 3 · как проходят занятия</span>
-      <h2>Понятный маршрут — от первой тетради до «я понял!»</h2>
-    </div>
-    <div class="method-grid">
-      <aside class="method-aside reveal">
-        <div class="room-card sticker">
-          <h3>Кабинет в центре</h3>
-          <p class="room-addr">г. Архангельск,<br>ул. Серафимовича, 13</p>
-          <div class="map-box" aria-label="Схема расположения кабинета">
-            <svg viewBox="0 0 320 190" role="img" aria-label="Улица Серафимовича, 13 — рядом с Троицким проспектом">
-              <rect width="320" height="190" fill="#F2EBD9"/>
-              <path d="M0 38 Q160 30 320 42" stroke="#C9BFA5" stroke-width="14" fill="none"/>
-              <path d="M0 118 Q160 110 320 122" stroke="#C9BFA5" stroke-width="16" fill="none"/>
-              <path d="M96 0 Q102 95 92 190" stroke="#C9BFA5" stroke-width="18" fill="none"/>
-              <path d="M242 0 Q236 95 246 190" stroke="#C9BFA5" stroke-width="12" fill="none"/>
-              <path d="M0 118 Q160 110 320 122" stroke="#FFFDF7" stroke-width="2" stroke-dasharray="8 8" fill="none"/>
-              <text x="14" y="26" font-family="Caveat,cursive" font-size="15" fill="#6E7390">Воскресенская ул.</text>
-              <text x="128" y="106" font-family="Caveat,cursive" font-size="16" fill="#6E7390">ул. Серафимовича</text>
-              <text x="76" y="182" font-family="Caveat,cursive" font-size="14" fill="#6E7390" transform="rotate(-84 76 182)">Троицкий пр.</text>
-              <text x="252" y="30" font-family="Caveat,cursive" font-size="13" fill="#6E7390" transform="rotate(84 252 30)">ул. Поморская</text>
-              <circle class="map-pin-ring" cx="160" cy="112" r="18" fill="none" stroke="#E03131" stroke-width="2"/>
-              <path d="M160 128c-7-9-11-13.5-11-19a11 11 0 1122 0c0 5.5-4 10-11 19z" fill="#E03131" stroke="#9E1B1B" stroke-width="2"/>
-              <circle cx="160" cy="108" r="4.4" fill="#FFFDF7"/>
-              <rect x="118" y="136" width="86" height="24" rx="7" fill="#FFFDF7" stroke="#20306B" stroke-width="1.6"/>
-              <text x="160" y="152" font-family="Rubik,sans-serif" font-weight="700" font-size="11" fill="#17255C" text-anchor="middle">мы здесь · д. 13</text>
-            </svg>
-          </div>
-          <div class="room-facts">
-            <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>45 минут · 2 раза в неделю</span>
-            <span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>пн–сб · 10:00–19:00</span>
-            <span><svg viewBox="0 0 24 24"><path d="M12 21c-5-6-7-9-7-12a7 7 0 1114 0c0 3-2 6-7 12z"/><circle cx="12" cy="9" r="2.6"/></svg>очно, 5 минут от Троицкого проспекта</span>
-          </div>
-          <p class="room-free">Первая встреча-диагностика — бесплатно ✓</p>
-          <a class="btn btn-sm" style="width:100%;justify-content:center" href="https://yandex.ru/maps/?text=%D0%90%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D0%B5%D1%80%D0%B0%D1%84%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87%D0%B0%2C%2013" target="_blank" rel="noopener">Открыть в Яндекс.Картах ↗</a>
-        </div>
-      </aside>
-      <div>
-        <div class="steps">
-          <div class="step sticker reveal" style="--d:.05s"><span class="step-num">1</span><div><h3>Знакомство и диагностика</h3><p><b>Бесплатно, 30 минут.</b> Смотрим школьные тетради, находим пробелы, ребёнок привыкает ко мне и к кабинету. Родителям — честная картина: что есть и что делать.</p></div></div>
-          <div class="step sticker reveal" style="--d:.12s"><span class="step-num">2</span><div><h3>Личный план на четверть</h3><p>Ставим понятные цели и подбираю методики под ребёнка: кому-то нужна строгая система, кому-то — игра, большинству — и то и другое.</p></div></div>
-          <div class="step sticker reveal" style="--d:.19s"><span class="step-num">3</span><div><h3>Занятия 2 раза в неделю</h3><p>45 минут: разминка-счёт → новая тема → игра-закрепление → <b>минутка гордости</b>: ребёнок сам рассказывает, что у него получилось.</p></div></div>
-          <div class="step sticker reveal" style="--d:.26s"><span class="step-num">4</span><div><h3>Отчёт родителям после каждого занятия</h3><p>Короткое сообщение в ВК: что прошли, что получилось, что потренировать дома. Раз в месяц — итоги и план на следующий.</p></div></div>
-        </div>
-        <div class="blend-card sticker reveal" style="--d:.1s">
-          <h3>Две школы — один ребёнок. Настройте мой микс:</h3>
-          <div class="blend-cols">
-            <div class="blend-col" id="cardClassic">
-              <h4>Советская школа <b id="blendClassic">50%</b></h4>
-              <ul><li>устный счёт каждый урок</li><li>каллиграфия и чистые тетради</li><li>диктанты и работа над ошибками</li><li>задачи «по действиям»</li></ul>
-            </div>
-            <div class="blend-col" id="cardPlay">
-              <h4>Современный подход <b id="blendPlay">50%</b></h4>
-              <ul><li>игровые механики и квесты</li><li>наглядные модели и схемы</li><li>короткие блоки под внимание ребёнка</li><li>бережная обратная связь</li></ul>
-            </div>
-          </div>
-          <div class="blend-slider">
-            <label for="blendRange"><span>← строже и системнее</span><span>больше игры →</span></label>
-            <input type="range" id="blendRange" min="0" max="100" value="50" step="1" aria-label="Баланс методик: классика и игра">
-            <div class="blend-bar" aria-hidden="true"><div id="blendFill" style="width:50%"></div></div>
-            <p id="blendPhrase">Золотая середина: правило объясняем — и сразу закрепляем игрой.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
+<div class="container">
+<div class="sec-head reveal">
+<span class="eyebrow">§ 3 · как проходят занятия</span>
+<h2>Понятный маршрут — от первой тетради до «я понял!»</h2>
+</div>
+<div class="method-grid">
+<aside class="method-aside reveal">
+<div class="room-card sticker">
+<h3>Кабинет в центре</h3>
+<p class="room-addr">г. Архангельск,<br>ул. Серафимовича, 13</p>
+<div class="map-box" aria-label="Схема расположения кабинета">
+<svg viewBox="0 0 320 190" role="img" aria-label="Улица Серафимовича, 13 — рядом с Троицким проспектом">
+<rect width="320" height="190" fill="#F2EBD9"/>
+<path d="M0 38 Q160 30 320 42" stroke="#C9BFA5" stroke-width="14" fill="none"/>
+<path d="M0 118 Q160 110 320 122" stroke="#C9BFA5" stroke-width="16" fill="none"/>
+<path d="M96 0 Q102 95 92 190" stroke="#C9BFA5" stroke-width="18" fill="none"/>
+<path d="M242 0 Q236 95 246 190" stroke="#C9BFA5" stroke-width="12" fill="none"/>
+<path d="M0 118 Q160 110 320 122" stroke="#FFFDF7" stroke-width="2" stroke-dasharray="8 8" fill="none"/>
+<text x="14" y="26" font-family="Caveat,cursive" font-size="15" fill="#6E7390">Воскресенская ул.</text>
+<text x="128" y="106" font-family="Caveat,cursive" font-size="16" fill="#6E7390">ул. Серафимовича</text>
+<text x="76" y="182" font-family="Caveat,cursive" font-size="14" fill="#6E7390" transform="rotate(-84 76 182)">Троицкий пр.</text>
+<text x="252" y="30" font-family="Caveat,cursive" font-size="13" fill="#6E7390" transform="rotate(84 252 30)">ул. Поморская</text>
+<circle class="map-pin-ring" cx="160" cy="112" r="18" fill="none" stroke="#E03131" stroke-width="2"/>
+<path d="M160 128c-7-9-11-13.5-11-19a11 11 0 1122 0c0 5.5-4 10-11 19z" fill="#E03131" stroke="#9E1B1B" stroke-width="2"/>
+<circle cx="160" cy="108" r="4.4" fill="#FFFDF7"/>
+<rect x="118" y="136" width="86" height="24" rx="7" fill="#FFFDF7" stroke="#20306B" stroke-width="1.6"/>
+<text x="160" y="152" font-family="Rubik,sans-serif" font-weight="700" font-size="11" fill="#17255C" text-anchor="middle">мы здесь · д. 13</text>
+</svg>
+</div>
+<div class="room-facts">
+<span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>45 минут · 2 раза в неделю</span>
+<span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>пн–сб · 10:00–19:00</span>
+<span><svg viewBox="0 0 24 24"><path d="M12 21c-5-6-7-9-7-12a7 7 0 1114 0c0 3-2 6-7 12z"/><circle cx="12" cy="9" r="2.6"/></svg>очно, 5 минут от Троицкого проспекта</span>
+</div>
+<p class="room-free">Диагностика — 500 ₽ · 30 минут · план на руках ✓</p>
+<a class="btn btn-sm" style="width:100%;justify-content:center" href="https://yandex.ru/maps/?text=%D0%90%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A1%D0%B5%D1%80%D0%B0%D1%84%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87%D0%B0%2C%2013" target="_blank" rel="noopener">Открыть в Яндекс.Картах ↗</a>
+</div>
+</aside>
+<div>
+<div class="steps">
+<div class="step sticker reveal" style="--d:.05s"><span class="step-num">1</span><div><h3>Знакомство и диагностика</h3><p><b>500 ₽, 30 минут.</b> Смотрим школьные тетради, находим пробелы, ребёнок привыкает ко мне и к кабинету. Вы уходите с картой пробелов и планом — они остаются у вас.</p></div></div>
+<div class="step sticker reveal" style="--d:.12s"><span class="step-num">2</span><div><h3>Личный план на четверть</h3><p>Ставим понятные цели и подбираю методики под ребёнка: кому-то нужна строгая система, кому-то — игра, большинству — и то и другое.</p></div></div>
+<div class="step sticker reveal" style="--d:.19s"><span class="step-num">3</span><div><h3>Занятия 2 раза в неделю</h3><p>45 минут: разминка-счёт → новая тема → игра-закрепление → <b>минутка гордости</b>: ребёнок сам рассказывает, что у него получилось.</p></div></div>
+<div class="step sticker reveal" style="--d:.26s"><span class="step-num">4</span><div><h3>Отчёт родителям после каждого занятия</h3><p>Короткое сообщение в ВК: что прошли, что получилось, что потренировать дома. Раз в месяц — итоги и план на следующий.</p></div></div>
+</div>
+<div class="blend-card sticker reveal" style="--d:.1s">
+<h3>Две школы — один ребёнок. Настройте мой микс:</h3>
+<div class="blend-cols">
+<div class="blend-col" id="cardClassic">
+<h4>Советская школа <b id="blendClassic">50%</b></h4>
+<ul><li>устный счёт каждый урок</li><li>каллиграфия и чистые тетради</li><li>диктанты и работа над ошибками</li><li>задачи «по действиям»</li></ul>
+</div>
+<div class="blend-col" id="cardPlay">
+<h4>Современный подход <b id="blendPlay">50%</b></h4>
+<ul><li>игровые механики и квесты</li><li>наглядные модели и схемы</li><li>короткие блоки под внимание ребёнка</li><li>бережная обратная связь</li></ul>
+</div>
+</div>
+<div class="blend-slider">
+<label for="blendRange"><span>← строже и системнее</span><span>больше игры →</span></label>
+<input type="range" id="blendRange" min="0" max="100" value="50" step="1" aria-label="Баланс методик: классика и игра">
+<div class="blend-bar" aria-hidden="true"><div id="blendFill" style="width:50%"></div></div>
+<p id="blendPhrase">Золотая середина: правило объясняем — и сразу закрепляем игрой.</p>
+</div>
+</div>
+<div class="partners-strip sticker reveal" style="--d:.14s">
+<svg class="flamingo" viewBox="0 0 64 64" aria-hidden="true">
+<ellipse cx="25" cy="40" rx="13" ry="9" fill="#F0619E"/>
+<path d="M17 38q7-5 14 0" stroke="#B0447A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M35 37C44 33 45 24 39 18 35 14 37 8 43 8" stroke="#F0619E" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="44" cy="9" r="4.5" fill="#F0619E"/>
+<path d="M48 8l8 2-7 4z" fill="#2B3050"/>
+<circle cx="45" cy="8" r="1.1" fill="#fff"/>
+<path d="M22 49v9M28 49l3 5-4 4" stroke="#B0447A" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<div class="ps-txt">
+<b>Детский центр «Фламинго» — мой идейный партнёр</b>
+<span>Идейное, творческое и методологическое партнёрство. Центр работает в Архангельске с 2004 года — вместе развитие детей получается цельнее и системнее.</span>
+</div>
+<a class="btn btn-sm" href="https://flamingo29.ru" target="_blank" rel="noopener">flamingo29.ru ↗</a>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <section id="reviews" class="section">
-  <div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="eyebrow">§ 4 · результаты</span>
-      <h2>Прогресс, который видно в тетради</h2>
-    </div>
-    <div class="results-grid">
-      <div id="progressCard" class="sticker reveal">
-        <h3>Дневник прогресса <small style="font-size:16px;color:var(--muted);font-weight:500">· понимание темы</small></h3>
-        <svg viewBox="0 0 320 180" role="img" aria-label="График: понимание темы растёт от «с трудом» в сентябре до «сам!» к декабрю">
-          <path d="M34 14 Q32 90 36 152" stroke="#20306B" stroke-width="2" fill="none" stroke-linecap="round"/>
-          <path d="M34 152 Q170 156 306 150" stroke="#20306B" stroke-width="2" fill="none" stroke-linecap="round"/>
-          <path d="M34 120h272M34 75h272M34 30h272" stroke="rgba(56,120,220,.2)" stroke-width="1" stroke-dasharray="4 6"/>
-          <text x="42" y="110" font-family="Caveat,cursive" font-size="15" fill="#6E7390">с трудом</text>
-          <text x="42" y="65" font-family="Caveat,cursive" font-size="15" fill="#6E7390">с подсказкой</text>
-          <text x="42" y="20" font-family="Caveat,cursive" font-size="15" font-weight="700" fill="#B72222">сам!</text>
-          <path id="progressPath" d="M48 120 L108 118 L168 76 L226 74 L280 30" stroke="#E03131" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle class="chart-dot" cx="48" cy="120" r="5" fill="#FFFDF7" stroke="#E03131" stroke-width="2.6"/>
-          <circle class="chart-dot" cx="108" cy="118" r="5" fill="#FFFDF7" stroke="#E03131" stroke-width="2.6"/>
-          <circle class="chart-dot" cx="168" cy="76" r="5" fill="#FFFDF7" stroke="#E03131" stroke-width="2.6"/>
-          <circle class="chart-dot" cx="226" cy="74" r="5" fill="#FFFDF7" stroke="#E03131" stroke-width="2.6"/>
-          <g class="chart-star"><path d="M280 18l3.4 7.6 8.2.7-6.2 5.5 1.9 8-7.3-4.5-7.3 4.5 1.9-8-6.2-5.5 8.2-.7z" fill="#FFC53D" stroke="#20306B" stroke-width="1.6"/></g>
-          <text x="196" y="17" font-family="Caveat,cursive" font-size="20" fill="#B72222" font-weight="700">я понял!</text>
-          <text x="42" y="172" font-family="Caveat,cursive" font-size="16" fill="#6E7390">сент</text>
-          <text x="102" y="172" font-family="Caveat,cursive" font-size="16" fill="#6E7390">окт</text>
-          <text x="162" y="172" font-family="Caveat,cursive" font-size="16" fill="#6E7390">нояб</text>
-          <text x="222" y="172" font-family="Caveat,cursive" font-size="16" fill="#6E7390">дек</text>
-        </svg>
-        <p class="chart-note">Сначала растёт понимание — оценки приходят следом. У каждого свой темп.</p>
-      </div>
-      <div class="stats-row reveal" style="--d:.1s">
-        <div class="stat sticker"><span class="stat-num"><span class="counter" data-count="45">0</span><small> мин</small></span><p><b>длится занятие</b>ровно столько, сколько малыш держит внимание</p></div>
-        <div class="stat sticker"><span class="stat-num"><span class="counter" data-count="2">0</span><small>× в нед.</small></span><p><b>оптимальный ритм</b>чаще — устанет, реже — забудет</p></div>
-        <div class="stat sticker"><span class="stat-num"><span class="counter" data-count="10">0</span><small> занятий</small></span><p><b>до первых «получилось!»</b>первый заметный прогресс — уже через 8–10 встреч</p></div>
-      </div>
-    </div>
-    <div class="rev-shell reveal">
-      <div id="revViewport" tabindex="0" role="region" aria-roledescription="карусель" aria-label="Отзывы родителей — листайте стрелками или перетаскиванием">
-        <div id="revTrack">
-          <div class="rev-slide" role="group" aria-label="Отзыв 1 из 4"><div class="rev-card">
-            <div class="rev-stars" data-stars="5" aria-label="Оценка 5 из 5"></div>
-            <p class="rev-quote">За полгода с твёрдой тройки — на четвёрку по математике. Миша сам просится на занятия, для меня это просто чудо. Настя объясняет так, что он приходит домой и учит меня.</p>
-            <div class="rev-author"><span class="rev-ava" style="background:#2B4FD8">О</span><div><b>Ольга</b><span>мама Миши</span></div><span class="rev-child">2 класс · математика</span></div>
-          </div></div>
-          <div class="rev-slide" role="group" aria-label="Отзыв 2 из 4"><div class="rev-card">
-            <div class="rev-stars" data-stars="5" aria-label="Оценка 5 из 5"></div>
-            <p class="rev-quote">Алиса боялась отвечать у доски и молчала, даже когда знала. Настя научила её не бояться ошибок — теперь дочь тянет руку и рассказывает про занятия с горящими глазами.</p>
-            <div class="rev-author"><span class="rev-ava" style="background:#E03131">Д</span><div><b>Дмитрий</b><span>папа Алисы</span></div><span class="rev-child">1 класс · оба предмета</span></div>
-          </div></div>
-          <div class="rev-slide" role="group" aria-label="Отзыв 3 из 4"><div class="rev-card">
-            <div class="rev-stars" data-stars="5" aria-label="Оценка 5 из 5"></div>
-            <p class="rev-quote">Диктанты были кошмаром всей семьи. Разобрали правила по полочкам, словарные слова учим карточками и играми. Последняя контрольная — пятёрка, София показала её всем родственникам.</p>
-            <div class="rev-author"><span class="rev-ava" style="background:#2E9E5B">М</span><div><b>Марина</b><span>мама Софии</span></div><span class="rev-child">3 класс · русский</span></div>
-          </div></div>
-          <div class="rev-slide" role="group" aria-label="Отзыв 4 из 4"><div class="rev-card">
-            <div class="rev-stars" data-stars="5" aria-label="Оценка 5 из 5"></div>
-            <p class="rev-quote">К ВПР готовились спокойно, без паники и ночных зубрёжек. Отчёты после каждого занятия — очень удобно: я всегда знаю, за что плачу и что происходит. Рекомендую.</p>
-            <div class="rev-author"><span class="rev-ava" style="background:#F0619E">Е</span><div><b>Екатерина</b><span>мама Тимофея</span></div><span class="rev-child">4 класс · подготовка к ВПР</span></div>
-          </div></div>
-        </div>
-      </div>
-      <div class="rev-controls">
-        <button class="rev-btn" id="revPrev" type="button" aria-label="Предыдущий отзыв"><svg viewBox="0 0 24 24"><use href="#i-left"/></svg></button>
-        <button class="rev-btn" id="revNext" type="button" aria-label="Следующий отзыв"><svg viewBox="0 0 24 24"><use href="#i-right"/></svg></button>
-        <div id="revDots" aria-label="Выбор отзыва"></div>
-        <span class="hand" style="font-size:18px;color:var(--muted);margin-left:auto;rotate:-1deg">можно листать рукой ↔</span>
-      </div>
-    </div>
-  </div>
+<div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
+<div class="container">
+<div class="sec-head reveal">
+<span class="eyebrow">§ 4 · результаты</span>
+<h2>Прогресс, который видно в тетради</h2>
+</div>
+<div class="results-grid">
+<div id="progressCard" class="sticker reveal">
+<h3>Дневник прогресса <small style="font-size:16px;color:var(--muted);font-weight:500">· понимание темы</small></h3>
+<svg viewBox="0 0 320 180" role="img" aria-label="График: понимание темы растёт от «с трудом» в сентябре до «сам!» к декабрю">
+<path d="M34 14 Q32 90 36 152" stroke="#20306B" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M34 152 Q170 156 306 150" stroke="#20306B" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M34 120h272M34 75h272M34 30h272" stroke="rgba(56,120,220,.2)" stroke-width="1" stroke-dasharray="4 6"/>
+<text x="42" y="110" font-family="Caveat,cursive" font-size="15" fill="#6E7390">с трудом</text>
+<text x="42" y="65" font-family="Caveat,cursive" font-size="15" fill="#6E7390">с подсказкой</text>
+<text x="42" y="20" font-family="Caveat,cursive" font-size="15" font-weight="700" fill="#B72222">сам!</text>
+<path id="progressPath" d="M48 120 L108 118 L168 76 L226 74 L280 30" stroke="#E03131" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="chart-dot" cx="48" cy="120" r="5" fill="#FFFDF7" stroke="#E03131" stroke-width="2.6"/>
+<circle class="chart-dot" cx="108" cy="118" r="5" fill="#FFFDF7" stroke="#E03131" stroke-width="2.6"/>
+<circle class="chart-dot" cx="168" cy="76" r="5" fill="#FFFDF7" stroke="#E03131" stroke-width="2.6"/>
+<circle class="chart-dot" cx="226" cy="74" r="5" fill="#FFFDF7" stroke="#E03131" stroke-width="2.6"/>
+<g class="chart-star"><path d="M280 18l3.4 7.6 8.2.7-6.2 5.5 1.9 8-7.3-4.5-7.3 4.5 1.9-8-6.2-5.5 8.2-.7z" fill="#FFC53D" stroke="#20306B" stroke-width="1.6"/></g>
+<text x="196" y="17" font-family="Caveat,cursive" font-size="20" fill="#B72222" font-weight="700">я понял!</text>
+<text x="42" y="172" font-family="Caveat,cursive" font-size="16" fill="#6E7390">сент</text>
+<text x="102" y="172" font-family="Caveat,cursive" font-size="16" fill="#6E7390">окт</text>
+<text x="162" y="172" font-family="Caveat,cursive" font-size="16" fill="#6E7390">нояб</text>
+<text x="222" y="172" font-family="Caveat,cursive" font-size="16" fill="#6E7390">дек</text>
+</svg>
+<p class="chart-note">Сначала растёт понимание — оценки приходят следом. У каждого свой темп.</p>
+</div>
+<div class="stats-row reveal" style="--d:.1s">
+<div class="stat sticker"><span class="stat-num"><span class="counter" data-count="45">0</span><small> мин</small></span><p><b>длится занятие</b>ровно столько, сколько малыш держит внимание</p></div>
+<div class="stat sticker"><span class="stat-num"><span class="counter" data-count="2">0</span><small>× в нед.</small></span><p><b>оптимальный ритм</b>чаще — устанет, реже — забудет</p></div>
+<div class="stat sticker"><span class="stat-num"><span class="counter" data-count="10">0</span><small> занятий</small></span><p><b>до первых «получилось!»</b>первый заметный прогресс — уже через 8–10 встреч</p></div>
+</div>
+</div>
+<div class="rev-shell reveal">
+<div id="revViewport" tabindex="0" role="region" aria-roledescription="карусель" aria-label="Отзывы родителей — листайте стрелками или перетаскиванием">
+<div id="revTrack">
+<div class="rev-slide" role="group" aria-label="Отзыв 1 из 4"><div class="rev-card">
+<div class="rev-stars" data-stars="5" aria-label="Оценка 5 из 5"></div>
+<p class="rev-quote">За полгода с твёрдой тройки — на четвёрку по математике. Миша сам просится на занятия, для меня это просто чудо. Анастасия Александровна объясняет так, что он приходит домой и учит меня.</p>
+<div class="rev-author"><span class="rev-ava" style="background:#2B4FD8">О</span><div><b>Ольга</b><span>мама Миши</span></div><span class="rev-child">2 класс · математика</span></div>
+</div></div>
+<div class="rev-slide" role="group" aria-label="Отзыв 2 из 4"><div class="rev-card">
+<div class="rev-stars" data-stars="5" aria-label="Оценка 5 из 5"></div>
+<p class="rev-quote">Алиса боялась отвечать у доски и молчала, даже когда знала. Анастасия Александровна научила её не бояться ошибок — теперь дочь тянет руку и рассказывает про занятия с горящими глазами.</p>
+<div class="rev-author"><span class="rev-ava" style="background:#E03131">Д</span><div><b>Дмитрий</b><span>папа Алисы</span></div><span class="rev-child">1 класс · оба предмета</span></div>
+</div></div>
+<div class="rev-slide" role="group" aria-label="Отзыв 3 из 4"><div class="rev-card">
+<div class="rev-stars" data-stars="5" aria-label="Оценка 5 из 5"></div>
+<p class="rev-quote">Диктанты были кошмаром всей семьи. Разобрали правила по полочкам, словарные слова учим карточками и играми. Последняя контрольная — пятёрка, София показала её всем родственникам.</p>
+<div class="rev-author"><span class="rev-ava" style="background:#2E9E5B">М</span><div><b>Марина</b><span>мама Софии</span></div><span class="rev-child">3 класс · русский</span></div>
+</div></div>
+<div class="rev-slide" role="group" aria-label="Отзыв 4 из 4"><div class="rev-card">
+<div class="rev-stars" data-stars="5" aria-label="Оценка 5 из 5"></div>
+<p class="rev-quote">К ВПР готовились спокойно, без паники и ночных зубрёжек. Отчёты после каждого занятия — очень удобно: я всегда знаю, за что плачу и что происходит. Рекомендую.</p>
+<div class="rev-author"><span class="rev-ava" style="background:#F0619E">Е</span><div><b>Екатерина</b><span>мама Тимофея</span></div><span class="rev-child">4 класс · подготовка к ВПР</span></div>
+</div></div>
+</div>
+</div>
+<div class="rev-controls">
+<button class="rev-btn" id="revPrev" type="button" aria-label="Предыдущий отзыв"><svg viewBox="0 0 24 24"><use href="#i-left"/></svg></button>
+<button class="rev-btn" id="revNext" type="button" aria-label="Следующий отзыв"><svg viewBox="0 0 24 24"><use href="#i-right"/></svg></button>
+<div id="revDots" aria-label="Выбор отзыва"></div>
+<span class="hand" style="font-size:18px;color:var(--muted);margin-left:auto;rotate:-1deg">можно листать рукой ↔</span>
+</div>
+</div>
+</div>
 </section>
-
 <section id="diary" class="section">
-  <div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
-  <div class="container">
-    <div class="diary-head reveal">
-      <div class="sec-head" style="margin-bottom:0">
-        <span class="eyebrow">§ 5 · дневник педагога</span>
-        <h2>Живые истории — прямо с моей страницы</h2>
-        <p class="lead">Это не про занятия напрямую — это про детей, маленькие победы и жизнь между уроками. Так вы узнаете меня ещё до первой встречи.</p>
-      </div>
-      <a class="btn btn-sm" href="https://vk.ru/korona0303" target="_blank" rel="noopener">Все записи в ВК ↗</a>
-    </div>
-    <div class="rev-shell reveal">
-      <div id="diaryViewport" tabindex="0" role="region" aria-roledescription="карусель" aria-label="Дневник педагога — записи из ВК, листайте стрелками или перетаскиванием">
-        <div id="diaryTrack">
-          <div class="diary-slide" role="group" aria-label="Запись 1 из 8"><article class="diary-card">
-            <div class="dphotos"><span class="tape" aria-hidden="true"></span>
-              <div class="dphotos-vp"><div class="dphotos-track">
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/glavnyj-1.jpg" alt="Сын Анастасии" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>PS. На фото — мой сын ♥</figcaption></figure>
-              </div></div>
-            </div>
-            <div class="dtext">
-              <div class="dmeta"><span class="ddate">7 ноября</span><span class="dlike">❤ 19</span><span class="dpin">📌 закреплено</span></div>
-              <h3>Главный результат — не пятёрка</h3>
-              <p>Главный результат работы репетитора — не пятёрка в дневнике. Когда ребёнок приходит к наставнику, он чаще всего приносит с собой страх ошибки и неуверенность.</p>
-              <p>Что делает репетитор: снимает этот страх — на индивидуальном занятии ошибка не приговор, а просто рабочий момент. И учит учиться: показывает, как ребёнку проще запоминать и структурировать информацию.</p>
-              <p>И в момент, когда сложная задача наконец решена, происходит главное. Ребёнок видит: «У меня получается». Эта вера в свои силы останется с ним навсегда, даже когда формулы из головы выветрятся. Это фундамент, который важнее любых оценок.</p>
-              <a class="dlink" href="https://vk.ru/wall53917799_2158" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
-            </div>
-          </article></div>
-          <div class="diary-slide" role="group" aria-label="Запись 2 из 8"><article class="diary-card">
-            <div class="dphotos"><span class="tape" aria-hidden="true"></span>
-              <div class="dphotos-vp"><div class="dphotos-track">
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/egor-1.jpg" alt="Егор за занятием" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Егор за занятием</figcaption></figure>
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/egor-2.jpg" alt="Нейроупражнения" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Нейроупражнения</figcaption></figure>
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/egor-3.jpg" alt="Пальчиковая гимнастика" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Пальчиковая гимнастика</figcaption></figure>
-              </div></div>
-            </div>
-            <div class="dtext">
-              <div class="dmeta"><span class="ddate">28 ноября</span><span class="dlike">❤ 11</span></div>
-              <h3>Новый ученик Егор — ему пять</h3>
-              <p>У меня появился новый ученик — Егор. Ему пять. Мы с ним изучаем числа в пределах 10, делаем нейроупражнения и пальчиковую гимнастику. Чтение решили оставить на следующий год.</p>
-              <p>Ещё хочется сказать: кроме мелкой моторики, нужно развивать ещё и крупную. Для чего? Расскажу в следующем посте.</p>
-              <a class="dlink" href="https://vk.ru/wall53917799_2173" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
-            </div>
-          </article></div>
-          <div class="diary-slide" role="group" aria-label="Запись 3 из 8"><article class="diary-card">
-            <div class="dphotos"><span class="tape" aria-hidden="true"></span>
-              <div class="dphotos-vp"><div class="dphotos-track">
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/uchitsya-1.jpg" alt="Занятия в «Леде»" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Учусь сама: занятия в «Леде»</figcaption></figure>
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/uchitsya-2.jpg" alt="Упражнения для развития мозга" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Упражнения для развития мозга</figcaption></figure>
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/uchitsya-3.jpg" alt="Мини-группа подготовки к школе" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Мини-группа подготовки к школе</figcaption></figure>
-              </div></div>
-            </div>
-            <div class="dtext">
-              <div class="dmeta"><span class="ddate">20 ноября</span><span class="dlike">❤ 18</span></div>
-              <h3>Люблю не только учить, но и учиться!</h3>
-              <p>В прошлом году вместе с подругой прошла цикл занятий у Надежды Викторовны Ермаковой из «Леды» — они были направлены на развитие головного мозга.</p>
-              <p>Часть упражнений, которые она показала, успешно применяю в своих уроках. Особенно ценю те методы, что помогают сделать занятия интереснее и эффективнее!</p>
-              <p>А сейчас набираю 2-ю мини-группу на подготовку к школе: среда 16:00–17:00, суббота 13:20–14:20. Кабинет — Серафимовича, 13.</p>
-              <a class="dlink" href="https://vk.ru/wall53917799_2166" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
-            </div>
-          </article></div>
-          <div class="diary-slide" role="group" aria-label="Запись 4 из 8"><article class="diary-card">
-            <div class="dphotos"><span class="tape" aria-hidden="true"></span>
-              <div class="dphotos-vp"><div class="dphotos-track">
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/makar-1.jpg" alt="Макар и советские учебники" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Макар и советские учебники</figcaption></figure>
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/makar-2.jpg" alt="Счётный материал: палочки, кубики, счёты" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Палочки, кубики, счёты — число руками</figcaption></figure>
-              </div></div>
-            </div>
-            <div class="dtext">
-              <div class="dmeta"><span class="ddate">1 ноября</span><span class="dlike">❤ 19</span></div>
-              <h3>Макар и советские учебники</h3>
-              <p>Знакомьтесь, это мой ученик Макар. Он на семейном обучении, а я помогаю ему осваивать школьную программу. Для занятий мы выбрали советские учебники: материал подаётся чётко и структурированно, темы выстроены от простого к сложному, а упражнений для закрепления — очень много.</p>
-              <p>Мне особенно нравится, что в советской арифметике активно используется счётный материал: палочки, кубики, счёты. Ребёнок не просто заучивает цифры, а буквально «ощущает» число руками. Так понимание математики становится прочным — на интуитивном уровне.</p>
-              <a class="dlink" href="https://vk.ru/wall53917799_2154" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
-            </div>
-          </article></div>
-          <div class="diary-slide" role="group" aria-label="Запись 5 из 8"><article class="diary-card">
-            <div class="dphotos"><span class="tape" aria-hidden="true"></span>
-              <div class="dphotos-vp"><div class="dphotos-track">
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/malyshi-1.jpg" alt="Кабинет на Серафимовича, 13" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Кабинет на Серафимовича, 13</figcaption></figure>
-              </div></div>
-            </div>
-            <div class="dtext">
-              <div class="dmeta"><span class="ddate">31 октября</span><span class="dlike">❤ 23</span></div>
-              <h3>Я на своём месте</h3>
-              <p>Сегодня я проводила занятия для малышей — учила их читать и считать. После урока поймала себя на мысли, что испытываю глубокое удовлетворение: я на своём месте и занимаюсь любимым делом.</p>
-              <blockquote class="dcomment">«Да и дети вас любят, Анастасия Александровна!»<small>— Мария, из комментариев к посту</small></blockquote>
-              <a class="dlink" href="https://vk.ru/wall53917799_2152" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
-            </div>
-          </article></div>
-          <div class="diary-slide" role="group" aria-label="Запись 6 из 8"><article class="diary-card">
-            <div class="dphotos"><span class="tape" aria-hidden="true"></span>
-              <div class="dphotos-vp"><div class="dphotos-track">
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/nabor-1.jpg" alt="Курс подготовки к школе" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Курс подготовки к школе</figcaption></figure>
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/nabor-2.jpg" alt="Занятия в мини-группе" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Занятия в мини-группе</figcaption></figure>
-              </div></div>
-            </div>
-            <div class="dtext">
-              <div class="dmeta"><span class="ddate">11 сентября</span><span class="dlike">❤ 41</span></div>
-              <h3>Открыт набор: подготовка к школе</h3>
-              <p>Открыт набор детей на курс подготовки к школе! В программе: обучение чтению и развитие речи; подготовка руки к письму — глазомер, мелкая моторика, логика; основы математики и счёт — понятие числа, работа над задачей, развитие межполушарных связей.</p>
-              <p>Занятия 2 раза в неделю. Кабинет: Архангельск, Серафимовича, 13. Для записи — в личные сообщения.</p>
-              <a class="dlink" href="https://vk.ru/wall53917799_2151" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
-            </div>
-          </article></div>
-          <div class="diary-slide" role="group" aria-label="Запись 7 из 8"><article class="diary-card">
-            <div class="dphotos"><span class="tape" aria-hidden="true"></span>
-              <div class="dphotos-vp"><div class="dphotos-track">
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/priglashayu-1.jpg" alt="Приглашаю учеников 1–4 классов" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Приглашаю учеников 1–4 классов</figcaption></figure>
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/priglashayu-2.jpg" alt="Кабинет на Серафимовича, 13" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Кабинет · Серафимовича, 13</figcaption></figure>
-              </div></div>
-            </div>
-            <div class="dtext">
-              <div class="dmeta"><span class="ddate">11 сентября</span><span class="dlike">❤ 59</span></div>
-              <h3>Приглашаю учеников 1–4 классов</h3>
-              <p>Приглашаю учеников 1–4 классов на занятия математикой и русским. Помогу вашему ребёнку: улучшить успеваемость, устранить пробелы в знаниях, справиться со школьными заданиями, уверенно чувствовать себя в классе.</p>
-              <p>Опыт работы в государственной и частной школе по современным и советским методикам. Кабинет: Архангельск, Серафимовича, 13.</p>
-              <a class="dlink" href="https://vk.ru/wall53917799_2149" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
-            </div>
-          </article></div>
-          <div class="diary-slide" role="group" aria-label="Запись 8 из 8"><article class="diary-card">
-            <div class="dphotos"><span class="tape" aria-hidden="true"></span>
-              <div class="dphotos-vp"><div class="dphotos-track">
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/ponaroshku-1.jpg" alt="Театр «Понарошку»" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Театр «Понарошку»</figcaption></figure>
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/ponaroshku-2.jpg" alt="Сказка «Волшебный конь»" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>«Волшебный конь»: сказку решает зритель</figcaption></figure>
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/ponaroshku-3.jpg" alt="Игры перед спектаклем" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Успели поиграть до спектакля</figcaption></figure>
-                <figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/ponaroshku-4.jpg" alt="Прогулка по городу" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Гуляли по городу весь день</figcaption></figure>
-              </div></div>
-            </div>
-            <div class="dtext">
-              <div class="dmeta"><span class="ddate">24 мая</span><span class="dlike">❤ 9</span></div>
-              <h3>Понарошку — и по-настоящему</h3>
-              <p>Сегодня ходили на спектакль в театр «Понарошку» — смотрели восточную сказку «Волшебный конь». Спектакль нам очень понравился: детям предложили самим решить, как закончится сказка. Конечно, победило добро и бескорыстие)))</p>
-              <p>Театр небольшой, но очень уютный — всё продумано, чтобы маленьким зрителям было комфортно. Перед спектаклем мы ещё успели поиграть, так как пришли рано. А одним спектаклем не ограничились — целый день прогуляли по городу.</p>
-              <a class="dlink" href="https://vk.ru/wall53917799_2141" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
-            </div>
-          </article></div>
-        </div>
-      </div>
-      <div class="rev-controls">
-        <button class="rev-btn" id="diaryPrev" type="button" aria-label="Предыдущая запись"><svg viewBox="0 0 24 24"><use href="#i-left"/></svg></button>
-        <button class="rev-btn" id="diaryNext" type="button" aria-label="Следующая запись"><svg viewBox="0 0 24 24"><use href="#i-right"/></svg></button>
-        <span id="diaryCounter">1 / 8</span>
-        <div id="diaryDots" aria-label="Выбор записи"></div>
-        <span class="hand" style="font-size:18px;color:var(--muted);margin-left:auto;rotate:-1deg">истории листаются ↔</span>
-      </div>
-    </div>
-  </div>
+<div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
+<div class="container">
+<div class="diary-head reveal">
+<div class="sec-head" style="margin-bottom:0">
+<span class="eyebrow">§ 5 · дневник педагога</span>
+<h2>Живые истории — прямо с моей страницы</h2>
+<p class="lead">Это не про занятия напрямую — это про детей, маленькие победы и жизнь между уроками. Так вы узнаете меня ещё до первой встречи.</p>
+</div>
+<a class="btn btn-sm" href="https://vk.ru/korona0303" target="_blank" rel="noopener">Все записи в ВК ↗</a>
+</div>
+<div class="rev-shell reveal">
+<div id="diaryViewport" tabindex="0" role="region" aria-roledescription="карусель" aria-label="Дневник педагога — записи из ВК, листайте стрелками или перетаскиванием">
+<div id="diaryTrack">
+<div class="diary-slide" role="group" aria-label="Запись 1 из 8"><article class="diary-card">
+<div class="dphotos"><span class="tape" aria-hidden="true"></span>
+<div class="dphotos-vp"><div class="dphotos-track">
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/glavnyj-1.jpg" alt="Сын Анастасии" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>PS. На фото — мой сын ♥</figcaption></figure>
+</div></div>
+</div>
+<div class="dtext">
+<div class="dmeta"><span class="ddate">7 ноября</span><span class="dlike">❤ 19</span><span class="dpin">📌 закреплено</span></div>
+<h3>Главный результат — не пятёрка</h3>
+<p>Главный результат работы репетитора — не пятёрка в дневнике. Когда ребёнок приходит к наставнику, он чаще всего приносит с собой страх ошибки и неуверенность.</p>
+<p>Что делает репетитор: снимает этот страх — на индивидуальном занятии ошибка не приговор, а просто рабочий момент. И учит учиться: показывает, как ребёнку проще запоминать и структурировать информацию.</p>
+<p>И в момент, когда сложная задача наконец решена, происходит главное. Ребёнок видит: «У меня получается». Эта вера в свои силы останется с ним навсегда, даже когда формулы из головы выветрятся. Это фундамент, который важнее любых оценок.</p>
+<a class="dlink" href="https://vk.ru/wall53917799_2158" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
+</div>
+</article></div>
+<div class="diary-slide" role="group" aria-label="Запись 2 из 8"><article class="diary-card">
+<div class="dphotos"><span class="tape" aria-hidden="true"></span>
+<div class="dphotos-vp"><div class="dphotos-track">
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/egor-1.jpg" alt="Егор за занятием" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Егор за занятием</figcaption></figure>
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/egor-2.jpg" alt="Нейроупражнения" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Нейроупражнения</figcaption></figure>
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/egor-3.jpg" alt="Пальчиковая гимнастика" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Пальчиковая гимнастика</figcaption></figure>
+</div></div>
+</div>
+<div class="dtext">
+<div class="dmeta"><span class="ddate">28 ноября</span><span class="dlike">❤ 11</span></div>
+<h3>Новый ученик Егор — ему пять</h3>
+<p>У меня появился новый ученик — Егор. Ему пять. Мы с ним изучаем числа в пределах 10, делаем нейроупражнения и пальчиковую гимнастику. Чтение решили оставить на следующий год.</p>
+<p>Ещё хочется сказать: кроме мелкой моторики, нужно развивать ещё и крупную. Для чего? Расскажу в следующем посте.</p>
+<a class="dlink" href="https://vk.ru/wall53917799_2173" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
+</div>
+</article></div>
+<div class="diary-slide" role="group" aria-label="Запись 3 из 8"><article class="diary-card">
+<div class="dphotos"><span class="tape" aria-hidden="true"></span>
+<div class="dphotos-vp"><div class="dphotos-track">
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/uchitsya-1.jpg" alt="Занятия в «Леде»" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Учусь сама: занятия в «Леде»</figcaption></figure>
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/uchitsya-2.jpg" alt="Упражнения для развития мозга" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Упражнения для развития мозга</figcaption></figure>
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/uchitsya-3.jpg" alt="Мини-группа подготовки к школе" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Мини-группа подготовки к школе</figcaption></figure>
+</div></div>
+</div>
+<div class="dtext">
+<div class="dmeta"><span class="ddate">20 ноября</span><span class="dlike">❤ 18</span></div>
+<h3>Люблю не только учить, но и учиться!</h3>
+<p>В прошлом году вместе с подругой прошла цикл занятий у Надежды Викторовны Ермаковой из «Леды» — они были направлены на развитие головного мозга.</p>
+<p>Часть упражнений, которые она показала, успешно применяю в своих уроках. Особенно ценю те методы, что помогают сделать занятия интереснее и эффективнее!</p>
+<p>А сейчас набираю 2-ю мини-группу на подготовку к школе: среда 16:00–17:00, суббота 13:20–14:20. Кабинет — Серафимовича, 13.</p>
+<a class="dlink" href="https://vk.ru/wall53917799_2166" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
+</div>
+</article></div>
+<div class="diary-slide" role="group" aria-label="Запись 4 из 8"><article class="diary-card">
+<div class="dphotos"><span class="tape" aria-hidden="true"></span>
+<div class="dphotos-vp"><div class="dphotos-track">
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/makar-1.jpg" alt="Макар и советские учебники" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Макар и советские учебники</figcaption></figure>
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/makar-2.jpg" alt="Счётный материал: палочки, кубики, счёты" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Палочки, кубики, счёты — число руками</figcaption></figure>
+</div></div>
+</div>
+<div class="dtext">
+<div class="dmeta"><span class="ddate">1 ноября</span><span class="dlike">❤ 19</span></div>
+<h3>Макар и советские учебники</h3>
+<p>Знакомьтесь, это мой ученик Макар. Он на семейном обучении, а я помогаю ему осваивать школьную программу. Для занятий мы выбрали советские учебники: материал подаётся чётко и структурированно, темы выстроены от простого к сложному, а упражнений для закрепления — очень много.</p>
+<p>Мне особенно нравится, что в советской арифметике активно используется счётный материал: палочки, кубики, счёты. Ребёнок не просто заучивает цифры, а буквально «ощущает» число руками. Так понимание математики становится прочным — на интуитивном уровне.</p>
+<a class="dlink" href="https://vk.ru/wall53917799_2154" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
+</div>
+</article></div>
+<div class="diary-slide" role="group" aria-label="Запись 5 из 8"><article class="diary-card">
+<div class="dphotos"><span class="tape" aria-hidden="true"></span>
+<div class="dphotos-vp"><div class="dphotos-track">
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/malyshi-1.jpg" alt="Кабинет на Серафимовича, 13" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Кабинет на Серафимовича, 13</figcaption></figure>
+</div></div>
+</div>
+<div class="dtext">
+<div class="dmeta"><span class="ddate">31 октября</span><span class="dlike">❤ 23</span></div>
+<h3>Я на своём месте</h3>
+<p>Сегодня я проводила занятия для малышей — учила их читать и считать. После урока поймала себя на мысли, что испытываю глубокое удовлетворение: я на своём месте и занимаюсь любимым делом.</p>
+<blockquote class="dcomment">«Да и дети вас любят, Анастасия Александровна!»<small>— Мария, из комментариев к посту</small></blockquote>
+<a class="dlink" href="https://vk.ru/wall53917799_2152" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
+</div>
+</article></div>
+<div class="diary-slide" role="group" aria-label="Запись 6 из 8"><article class="diary-card">
+<div class="dphotos"><span class="tape" aria-hidden="true"></span>
+<div class="dphotos-vp"><div class="dphotos-track">
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/nabor-1.jpg" alt="Курс подготовки к школе" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Курс подготовки к школе</figcaption></figure>
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/nabor-2.jpg" alt="Занятия в мини-группе" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Занятия в мини-группе</figcaption></figure>
+</div></div>
+</div>
+<div class="dtext">
+<div class="dmeta"><span class="ddate">11 сентября</span><span class="dlike">❤ 41</span></div>
+<h3>Открыт набор: подготовка к школе</h3>
+<p>Открыт набор детей на курс подготовки к школе! В программе: обучение чтению и развитие речи; подготовка руки к письму — глазомер, мелкая моторика, логика; основы математики и счёт — понятие числа, работа над задачей, развитие межполушарных связей.</p>
+<p>Занятия 2 раза в неделю. Кабинет: Архангельск, Серафимовича, 13. Для записи — в личные сообщения.</p>
+<a class="dlink" href="https://vk.ru/wall53917799_2151" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
+</div>
+</article></div>
+<div class="diary-slide" role="group" aria-label="Запись 7 из 8"><article class="diary-card">
+<div class="dphotos"><span class="tape" aria-hidden="true"></span>
+<div class="dphotos-vp"><div class="dphotos-track">
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/priglashayu-1.jpg" alt="Приглашаю учеников 1–4 классов" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Приглашаю учеников 1–4 классов</figcaption></figure>
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/priglashayu-2.jpg" alt="Кабинет на Серафимовича, 13" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Кабинет · Серафимовича, 13</figcaption></figure>
+</div></div>
+</div>
+<div class="dtext">
+<div class="dmeta"><span class="ddate">11 сентября</span><span class="dlike">❤ 59</span></div>
+<h3>Приглашаю учеников 1–4 классов</h3>
+<p>Приглашаю учеников 1–4 классов на занятия математикой и русским. Помогу вашему ребёнку: улучшить успеваемость, устранить пробелы в знаниях, справиться со школьными заданиями, уверенно чувствовать себя в классе.</p>
+<p>Опыт работы в государственной и частной школе по современным и советским методикам. Кабинет: Архангельск, Серафимовича, 13.</p>
+<a class="dlink" href="https://vk.ru/wall53917799_2149" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
+</div>
+</article></div>
+<div class="diary-slide" role="group" aria-label="Запись 8 из 8"><article class="diary-card">
+<div class="dphotos"><span class="tape" aria-hidden="true"></span>
+<div class="dphotos-vp"><div class="dphotos-track">
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/ponaroshku-1.jpg" alt="Театр «Понарошку»" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Театр «Понарошку»</figcaption></figure>
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/ponaroshku-2.jpg" alt="Сказка «Волшебный конь»" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>«Волшебный конь»: сказку решает зритель</figcaption></figure>
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/ponaroshku-3.jpg" alt="Игры перед спектаклем" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Успели поиграть до спектакля</figcaption></figure>
+<figure class="dphoto"><div class="dframe"><div class="dph"><svg viewBox="0 0 24 24"><use href="#i-cam"/></svg><span>фото из поста</span></div><img src="img/diary/ponaroshku-4.jpg" alt="Прогулка по городу" loading="lazy" onload="this.classList.add('ok')" onerror="this.remove()"></div><figcaption>Гуляли по городу весь день</figcaption></figure>
+</div></div>
+</div>
+<div class="dtext">
+<div class="dmeta"><span class="ddate">24 мая</span><span class="dlike">❤ 9</span></div>
+<h3>Понарошку — и по-настоящему</h3>
+<p>Сегодня ходили на спектакль в театр «Понарошку» — смотрели восточную сказку «Волшебный конь». Спектакль нам очень понравился: детям предложили самим решить, как закончится сказка. Конечно, победило добро и бескорыстие)))</p>
+<p>Театр небольшой, но очень уютный — всё продумано, чтобы маленьким зрителям было комфортно. Перед спектаклем мы ещё успели поиграть, так как пришли рано. А одним спектаклем не ограничились — целый день прогуляли по городу.</p>
+<a class="dlink" href="https://vk.ru/wall53917799_2141" target="_blank" rel="noopener">Читать оригинал в ВК ↗</a>
+</div>
+</article></div>
+</div>
+</div>
+<div class="rev-controls">
+<button class="rev-btn" id="diaryPrev" type="button" aria-label="Предыдущая запись"><svg viewBox="0 0 24 24"><use href="#i-left"/></svg></button>
+<button class="rev-btn" id="diaryNext" type="button" aria-label="Следующая запись"><svg viewBox="0 0 24 24"><use href="#i-right"/></svg></button>
+<span id="diaryCounter">1 / 8</span>
+<div id="diaryDots" aria-label="Выбор записи"></div>
+<span class="hand" style="font-size:18px;color:var(--muted);margin-left:auto;rotate:-1deg">истории листаются ↔</span>
+</div>
+</div>
+</div>
 </section>
-
 <section id="price" class="section">
-  <div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="eyebrow">§ 6 · форматы и стоимость</span>
-      <h2>Выберите, как удобнее заниматься</h2>
-      <p class="lead">Оплата по занятиям — без пакетов, абонементов и «сгорающих» уроков.</p>
-    </div>
-    <div class="price-grid">
-      <article class="price-card sticker featured reveal" style="--d:.05s">
-        <span class="price-tag">выбирают чаще ♥</span>
-        <h3>Индивидуально</h3><p class="price-sub">один на один, весь темп — под ребёнка</p>
-        <p class="price-val">800 ₽ <small>/ 45 минут</small></p>
-        <ul>
-          <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>максимум внимания и гибкий план</li>
-          <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>разбор школьной домашки на занятии</li>
-          <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>отчёт родителю после каждого урока</li>
-        </ul>
-        <button class="btn btn-red pick-format" data-format="Индивидуально" type="button">Выбрать этот формат</button>
-      </article>
-      <article class="price-card sticker reveal" style="--d:.12s">
-        <h3>В паре</h3><p class="price-sub">с другом или одноклассником</p>
-        <p class="price-val">600 ₽ <small>/ с ребёнка</small></p>
-        <ul>
-          <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>веселее: считаем наперегонки</li>
-          <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>подбираю пару по уровню и темпу</li>
-          <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>выгоднее индивидуального</li>
-        </ul>
-        <button class="btn pick-format" data-format="В паре" type="button">Выбрать этот формат</button>
-      </article>
-      <article class="price-card sticker reveal" style="--d:.19s">
-        <h3>Мини-группа</h3><p class="price-sub">до 3 детей, игровые занятия</p>
-        <p class="price-val">450 ₽ <small>/ с ребёнка</small></p>
-        <ul>
-          <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>математические игры и квесты</li>
-          <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>олимпиадные задачки по силам</li>
-          <li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>командный дух и мягкая конкуренция</li>
-        </ul>
-        <button class="btn pick-format" data-format="Мини-группа" type="button">Выбрать этот формат</button>
-      </article>
-    </div>
-    <p class="price-note reveal">✎ Диагностика — бесплатно. Если после неё решите не заниматься — я только рада знакомству.</p>
-  </div>
+<div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
+<div class="container">
+<div class="sec-head reveal">
+<span class="eyebrow">§ 6 · форматы и стоимость</span>
+<h2>Выберите, как удобнее заниматься</h2>
+<p class="lead">Оплата по занятиям — без пакетов, абонементов и «сгорающих» уроков.</p>
+</div>
+<div class="diag-offer sticker reveal">
+<div>
+<div class="do-head"><h3>Диагностика</h3><span class="do-price">500 ₽ <small>/ 30 минут</small></span></div>
+<p>Честно: я не делаю диагностику бесплатной. Бесплатный совет редко слушают внимательно — и он редко бывает глубоким. За символическую плату я беру ответственность: полное внимание к вашему ребёнку, опыт государственной и частной школы и профессиональное чутьё, наработанное за годы.</p>
+<ul>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>смотрим тетради и находим пробелы</li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>честный ответ: нужен ли репетитор вообще</li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>карта пробелов и план — остаются у вас</li>
+</ul>
+</div>
+<div class="do-side">
+<a class="btn btn-red" href="#contact">Записаться на диагностику</a>
+<span class="do-hand">такое не дарят — это внимание и труд ✎</span>
+</div>
+</div>
+<div class="price-grid">
+<article class="price-card sticker featured reveal" style="--d:.05s">
+<span class="price-tag">выбирают чаще ♥</span>
+<h3>Индивидуально</h3><p class="price-sub">один на один, весь темп — под ребёнка</p>
+<p class="price-val">1000 ₽ <small>/ 45 минут</small></p>
+<ul>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>максимум внимания и гибкий план</li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>разбор школьной домашки на занятии</li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>отчёт родителю после каждого урока</li>
+</ul>
+<button class="btn btn-red pick-format" data-format="Индивидуально" type="button">Выбрать этот формат</button>
+</article>
+<article class="price-card sticker reveal" style="--d:.12s">
+<h3>В паре</h3><p class="price-sub">с другом или одноклассником</p>
+<p class="price-val">750 ₽ <small>/ с ребёнка</small></p>
+<ul>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>веселее: считаем наперегонки</li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>подбираю пару по уровню и темпу</li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>выгоднее индивидуального</li>
+</ul>
+<button class="btn pick-format" data-format="В паре" type="button">Выбрать этот формат</button>
+</article>
+<article class="price-card sticker reveal" style="--d:.19s">
+<h3>Мини-группа</h3><p class="price-sub">от 3 детей · собираем по запросу</p>
+<p class="price-val">600 ₽ <small>/ с ребёнка</small></p>
+<ul>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>математические игры и квесты</li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>олимпиадные задачки по силам</li>
+<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg>командный дух и мягкая конкуренция</li>
+</ul>
+<button class="btn pick-format" data-format="Мини-группа" type="button">Выбрать этот формат</button>
+</article>
+</div>
+<p class="price-note reveal">✎ После диагностики план остаётся у вас — даже если решите не заниматься.</p>
+</div>
 </section>
-
 <section id="faq" class="section">
-  <div class="blob blob-a" aria-hidden="true"></div>
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="eyebrow">§ 7 · частые вопросы</span>
-      <h2>Родители обычно спрашивают</h2>
-    </div>
-    <div class="faq-list">
-      <div class="faq-item sticker reveal" style="--d:.03s">
-        <button class="faq-q" type="button" aria-expanded="false">С каким классом лучше начинать?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
-        <div class="faq-a"><div class="faq-a-in"><p>С тем, в котором ребёнок учится сейчас :) Чем раньше закроем пробел, тем легче дальше. Но и в 4 классе за год можно успеть очень многое — включая спокойную подготовку к ВПР.</p></div></div>
-      </div>
-      <div class="faq-item sticker reveal" style="--d:.06s">
-        <button class="faq-q" type="button" aria-expanded="false">Занятия очные или онлайн?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
-        <div class="faq-a"><div class="faq-a-in"><p>Основной формат — очно в кабинете на Серафимовича, 13: малышам важны живой контакт, настоящая тетрадь и игры на столе. Онлайн — по договорённости, для 3–4 классов.</p></div></div>
-      </div>
-      <div class="faq-item sticker reveal" style="--d:.09s">
-        <button class="faq-q" type="button" aria-expanded="false">Ребёнок стесняется и боится ошибок. Что делать?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
-        <div class="faq-a"><div class="faq-a-in"><p>Это нормально и очень частая история. Первые занятия — знакомство и игры, где ошибаться безопасно. Ошибка у нас — подсказка, что тренировать, а не повод для двойки.</p></div></div>
-      </div>
-      <div class="faq-item sticker reveal" style="--d:.12s">
-        <button class="faq-q" type="button" aria-expanded="false">Задаёте ли домашние задания?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
-        <div class="faq-a"><div class="faq-a-in"><p>Небольшие и посильные: 10–15 минут, часто в игровой форме. Школьную домашку разбираем на занятии — вторую «сверху» я не задаю, вечера должны оставаться семейными.</p></div></div>
-      </div>
-      <div class="faq-item sticker reveal" style="--d:.15s">
-        <button class="faq-q" type="button" aria-expanded="false">Как я узнаю о прогрессе?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
-        <div class="faq-a"><div class="faq-a-in"><p>После каждого занятия присылаю короткий отчёт в ВК: что прошли, что получилось, что потренировать дома. Раз в месяц — итоги и план. Никаких «всё хорошо» без конкретики.</p></div></div>
-      </div>
-      <div class="faq-item sticker reveal" style="--d:.18s">
-        <button class="faq-q" type="button" aria-expanded="false">Можно одно занятие перед контрольной?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
-        <div class="faq-a"><div class="faq-a-in"><p>Можно, но честно скажу: одна встреча снимет панику, а уверенность даёт ритм. Разберём предстоящую контрольную, а дальше решим вместе — без обязательств.</p></div></div>
-      </div>
-    </div>
-  </div>
+<div class="blob blob-a" aria-hidden="true"></div>
+<div class="container">
+<div class="sec-head reveal">
+<span class="eyebrow">§ 7 · частые вопросы</span>
+<h2>Родители обычно спрашивают</h2>
+</div>
+<div class="faq-list">
+<div class="faq-item sticker reveal" style="--d:.03s">
+<button class="faq-q" type="button" aria-expanded="false">С каким классом лучше начинать?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
+<div class="faq-a"><div class="faq-a-in"><p>С тем, в котором ребёнок учится сейчас :) Чем раньше закроем пробел, тем легче дальше. Но и в 4 классе за год можно успеть очень многое — включая спокойную подготовку к ВПР.</p></div></div>
+</div>
+<div class="faq-item sticker reveal" style="--d:.05s">
+<button class="faq-q" type="button" aria-expanded="false">Берёте ли дошкольников на подготовку к школе?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
+<div class="faq-a"><div class="faq-a-in"><p>Да! Комплексное занятие: обучение чтению, развитие речи, математика и логика, подготовка руки к письму — штриховка, обводка, нажим. Плюс умение отвечать на вопросы педагога и работать в группе. Выберите «до школы» в разделе программ — там весь перечень.</p></div></div>
+</div>
+<div class="faq-item sticker reveal" style="--d:.07s">
+<button class="faq-q" type="button" aria-expanded="false">Почему диагностика платная?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
+<div class="faq-a"><div class="faq-a-in"><p>Потому что честный разбор — это работа: 30 минут полного внимания, опыт и план на руках. Бесплатные советы обычно слушают вполуха. 500 ₽ — символическая плата за то, что я беру ответственность за результат встречи. Если решите не заниматься — план останется у вас, и это тоже результат.</p></div></div>
+</div>
+<div class="faq-item sticker reveal" style="--d:.09s">
+<button class="faq-q" type="button" aria-expanded="false">Занятия очные или онлайн?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
+<div class="faq-a"><div class="faq-a-in"><p>Основной формат — очно в кабинете на Серафимовича, 13: малышам важны живой контакт, настоящая тетрадь и игры на столе. Онлайн — по договорённости, для 3–4 классов.</p></div></div>
+</div>
+<div class="faq-item sticker reveal" style="--d:.11s">
+<button class="faq-q" type="button" aria-expanded="false">Ребёнок стесняется и боится ошибок. Что делать?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
+<div class="faq-a"><div class="faq-a-in"><p>Это нормально и очень частая история. Первые занятия — знакомство и игры, где ошибаться безопасно. Ошибка у нас — подсказка, что тренировать, а не повод для двойки.</p></div></div>
+</div>
+<div class="faq-item sticker reveal" style="--d:.13s">
+<button class="faq-q" type="button" aria-expanded="false">Задаёте ли домашние задания?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
+<div class="faq-a"><div class="faq-a-in"><p>Небольшие и посильные: 10–15 минут, часто в игровой форме. Школьную домашку разбираем на занятии — вторую «сверху» я не задаю, вечера должны оставаться семейными.</p></div></div>
+</div>
+<div class="faq-item sticker reveal" style="--d:.15s">
+<button class="faq-q" type="button" aria-expanded="false">Как я узнаю о прогрессе?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
+<div class="faq-a"><div class="faq-a-in"><p>После каждого занятия присылаю короткий отчёт в ВК: что прошли, что получилось, что потренировать дома. Раз в месяц — итоги и план. Никаких «всё хорошо» без конкретики.</p></div></div>
+</div>
+<div class="faq-item sticker reveal" style="--d:.17s">
+<button class="faq-q" type="button" aria-expanded="false">Можно одно занятие перед контрольной?<span class="fq-ico"><svg viewBox="0 0 14 14"><path d="M7 1v12M1 7h12"/></svg></span></button>
+<div class="faq-a"><div class="faq-a-in"><p>Можно, но честно скажу: одна встреча снимет панику, а уверенность даёт ритм. Разберём предстоящую контрольную, а дальше решим вместе — без обязательств.</p></div></div>
+</div>
+</div>
+</div>
 </section>
-
 <section id="contact">
-  <div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
-  <span class="c-doodle" style="top:60px;right:6%;font-size:46px" aria-hidden="true">А+</span>
-  <span class="c-doodle" style="bottom:70px;left:4%;font-size:38px;animation-delay:-3s" aria-hidden="true">7×8</span>
-  <div class="container">
-    <div class="contact-grid">
-      <div class="reveal">
-        <span class="eyebrow">§ 8 · запись</span>
-        <h2>Запишитесь на бесплатную диагностику</h2>
-        <p class="lead">Заполните форму — я соберу сообщение, и вы отправите его мне в ВК одним нажатием. Или напишите сразу в личные сообщения, как вам удобнее.</p>
-        <div class="c-steps">
-          <div class="c-step"><i>1</i><p><b>Отвечаю в течение дня</b> — задам пару уточняющих вопросов.</p></div>
-          <div class="c-step"><i>2</i><p><b>Подберём время</b> — есть окна после школы и в субботу утром.</p></div>
-          <div class="c-step"><i>3</i><p><b>Знакомимся</b> — смотрим тетради, играем в счёт, составляем план.</p></div>
-        </div>
-        <div class="c-alt">
-          <a class="btn btn-amber" data-vk href="https://vk.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-send"/></svg>Написать в ВК напрямую</a>
-          <span class="hand" style="font-size:19px;color:rgba(237,233,218,.7)">отвечаю быстро ♥</span>
-        </div>
-        <span class="c-addr">📍 Архангельск, ул. Серафимовича, 13 · пн–сб 10:00–19:00</span>
-      </div>
-      <div id="formCard" class="reveal" style="--d:.12s">
-        <div class="form-inner">
-          <form id="bookForm" novalidate>
-            <h3>Заявка на диагностику</h3>
-            <p class="form-sub">бесплатно · 30 минут · ни к чему не обязывает</p>
-            <div class="f-row">
-              <div class="field"><label for="fParent">Ваше имя *</label><input id="fParent" type="text" autocomplete="name" placeholder="Как к вам обращаться"><span class="err-note">напишите имя, пожалуйста ✎</span></div>
-              <div class="field"><label for="fChild">Имя ребёнка</label><input id="fChild" type="text" placeholder="Например, Миша"></div>
-            </div>
-            <div class="f-row">
-              <div class="field"><label for="fClass">Класс</label>
-                <select id="fClass"><option value="1">1 класс</option><option value="2" selected>2 класс</option><option value="3">3 класс</option><option value="4">4 класс</option></select>
-              </div>
-              <div class="field"><label for="fFormat">Формат</label>
-                <select id="fFormat"><option>Индивидуально</option><option>В паре</option><option>Мини-группа</option><option>Пока не знаю</option></select>
-              </div>
-            </div>
-            <div class="field"><label>Предметы</label>
-              <div class="subj-row">
-                <button class="subj-chip on" data-subj="math" type="button" aria-pressed="true">＋ Математика</button>
-                <button class="subj-chip on" data-subj="rus" type="button" aria-pressed="true">✎ Русский язык</button>
-              </div>
-            </div>
-            <div class="field"><label>Карта пробелов</label><div id="formTags"></div></div>
-            <div class="field"><label for="fComment">Комментарий</label><textarea id="fComment" placeholder="Что беспокоит, какие оценки, удобное время…"></textarea></div>
-            <div class="f-row">
-              <div class="field"><label for="fContactKind">Как связаться</label>
-                <select id="fContactKind"><option>ВК</option><option>Телефон</option><option>WhatsApp</option><option>Telegram</option></select>
-              </div>
-              <div class="field"><label for="fContact">Ник ВК или телефон *</label><input id="fContact" type="text" placeholder="@id или +7 …"><span class="err-note">без контакта не смогу ответить ✎</span></div>
-            </div>
-            <button class="btn btn-primary" type="submit"><svg viewBox="0 0 24 24"><use href="#i-send"/></svg>Отправить заявку</button>
-            <p class="form-foot">Нажимая кнопку, вы соглашаетесь на обработку указанных данных — только для ответа на заявку.</p>
-          </form>
-          <div id="formSuccess" aria-live="polite">
-            <span class="big-stamp" aria-hidden="true"><svg viewBox="0 0 104 92"><ellipse cx="52" cy="46" rx="46" ry="38"/></svg><span>5</span></span>
-            <h3>Заявка собрана!</h3>
-            <p>Осталось отправить её Анастасии в личные сообщения ВК — текст уже готов, просто скопируйте.</p>
-            <pre id="msgPreview"></pre>
-            <div class="success-btns">
-              <button class="btn btn-primary" id="copyMsgBtn" type="button"><svg viewBox="0 0 24 24"><use href="#i-copy"/></svg><span>Скопировать текст</span></button>
-              <a class="btn btn-amber" data-vk href="https://vk.com/" target="_blank" rel="noopener">Открыть ВК ↗</a>
-            </div>
-            <button id="resetFormBtn" type="button">← заполнить ещё раз</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="blob blob-a" aria-hidden="true"></div><div class="blob blob-b" aria-hidden="true"></div>
+<span class="c-doodle" style="top:60px;right:6%;font-size:46px" aria-hidden="true">А+</span>
+<span class="c-doodle" style="bottom:70px;left:4%;font-size:38px;animation-delay:-3s" aria-hidden="true">7×8</span>
+<div class="container">
+<div class="contact-grid">
+<div class="reveal">
+<span class="eyebrow">§ 8 · запись</span>
+<h2>Запишитесь на диагностику — 500 ₽</h2>
+<p class="lead">Заполните форму — я соберу сообщение, и вы отправите его мне в ВК одним нажатием. Или напишите сразу в личные сообщения, как вам удобнее.</p>
+<div class="c-steps">
+<div class="c-step"><i>1</i><p><b>Отвечаю в течение дня</b> — задам пару уточняющих вопросов.</p></div>
+<div class="c-step"><i>2</i><p><b>Подберём время</b> — есть окна после школы и в субботу утром.</p></div>
+<div class="c-step"><i>3</i><p><b>Знакомимся</b> — смотрим тетради, играем в счёт, составляем план.</p></div>
+</div>
+<div class="c-alt">
+<a class="btn btn-amber" data-vk href="https://vk.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-send"/></svg>Написать в ВК напрямую</a>
+<span class="hand" style="font-size:19px;color:rgba(237,233,218,.7)">отвечаю быстро ♥</span>
+</div>
+<span class="c-addr">📍 Архангельск, ул. Серафимовича, 13 · пн–сб 10:00–19:00</span>
+</div>
+<div id="formCard" class="reveal" style="--d:.12s">
+<div class="form-inner">
+<form id="bookForm" novalidate>
+<h3>Заявка на диагностику</h3>
+<p class="form-sub">500 ₽ · 30 минут · план на руках</p>
+<div class="f-row">
+<div class="field"><label for="fParent">Ваше имя *</label><input id="fParent" type="text" autocomplete="name" placeholder="Как к вам обращаться"><span class="err-note">напишите имя, пожалуйста ✎</span></div>
+<div class="field"><label for="fChild">Имя ребёнка</label><input id="fChild" type="text" placeholder="Например, Миша"></div>
+</div>
+<div class="f-row">
+<div class="field"><label for="fClass">Класс</label>
+<select id="fClass"><option value="0">Дошкольник · подготовка к школе</option><option value="1">1 класс</option><option value="2" selected>2 класс</option><option value="3">3 класс</option><option value="4">4 класс</option></select>
+</div>
+<div class="field"><label for="fFormat">Формат</label>
+<select id="fFormat"><option>Индивидуально</option><option>В паре</option><option>Мини-группа</option><option>Пока не знаю</option></select>
+</div>
+</div>
+<div class="field"><label>Предметы</label>
+<div class="subj-row">
+<button class="subj-chip on" data-subj="math" type="button" aria-pressed="true">＋ Математика</button>
+<button class="subj-chip on" data-subj="rus" type="button" aria-pressed="true">✎ Русский язык</button>
+</div>
+</div>
+<div class="field"><label>Карта пробелов</label><div id="formTags"></div></div>
+<div class="field"><label for="fComment">Комментарий</label><textarea id="fComment" placeholder="Что беспокоит, какие оценки, удобное время…"></textarea></div>
+<div class="f-row">
+<div class="field"><label for="fContactKind">Как связаться</label>
+<select id="fContactKind"><option>ВК</option><option>Телефон</option><option>WhatsApp</option><option>Telegram</option></select>
+</div>
+<div class="field"><label for="fContact">Ник ВК или телефон *</label><input id="fContact" type="text" placeholder="@id или +7 …"><span class="err-note">без контакта не смогу ответить ✎</span></div>
+</div>
+<button class="btn btn-primary" type="submit"><svg viewBox="0 0 24 24"><use href="#i-send"/></svg>Отправить заявку</button>
+<p class="form-foot">Нажимая кнопку, вы соглашаетесь на обработку указанных данных — только для ответа на заявку.</p>
+</form>
+<div id="formSuccess" aria-live="polite">
+<span class="big-stamp" aria-hidden="true"><svg viewBox="0 0 104 92"><ellipse cx="52" cy="46" rx="46" ry="38"/></svg><span>5</span></span>
+<h3>Заявка собрана!</h3>
+<p>Осталось отправить её Анастасии Александровне в личные сообщения ВК — текст уже готов, просто скопируйте.</p>
+<pre id="msgPreview"></pre>
+<div class="success-btns">
+<button class="btn btn-primary" id="copyMsgBtn" type="button"><svg viewBox="0 0 24 24"><use href="#i-copy"/></svg><span>Скопировать текст</span></button>
+<a class="btn btn-amber" data-vk href="https://vk.com/" target="_blank" rel="noopener">Открыть ВК ↗</a>
+</div>
+<button id="resetFormBtn" type="button">← заполнить ещё раз</button>
+</div>
+</div>
+</div>
+</div>
+</div>
 </section>
-
 <div class="forest" aria-hidden="true"><svg id="forestSvg" viewBox="0 0 1200 170" preserveAspectRatio="xMidYMax slice"></svg></div>
-
 <div class="share-strip">
-  <div class="container">
-    <div class="share-card reveal">
-      <span class="hand">Буду благодарна за репост ❤️</span>
-      <p>Поделитесь с теми, кому эта информация актуальна — вдруг именно у них ребёнок мучается с домашкой.</p>
-      <div class="share-btns">
-        <a class="btn btn-sm" id="shareVk" href="https://vk.com/share.php" target="_blank" rel="noopener">Поделиться в ВК</a>
-        <button class="btn btn-sm" id="copyLink" type="button"><span>Скопировать ссылку</span></button>
-      </div>
-    </div>
-  </div>
+<div class="container">
+<div class="share-card reveal">
+<span class="hand">Буду благодарна за репост ❤️</span>
+<p>Поделитесь с теми, кому эта информация актуальна — вдруг именно у них ребёнок мучается с домашкой.</p>
+<div class="share-btns">
+<a class="btn btn-sm" id="shareVk" href="https://vk.com/share.php" target="_blank" rel="noopener">Поделиться в ВК</a>
+<button class="btn btn-sm" id="copyLink" type="button"><span>Скопировать ссылку</span></button>
+</div>
+</div>
+</div>
 </div>
 <footer>
-  <div class="container">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <span class="brand-name" style="font-family:var(--font-d);font-weight:900;font-size:22px">на пятёрку</span><br>
-        <span class="brand-sub" style="font-family:var(--font-h);font-size:18px">Анастасия · репетитор начальных классов</span>
-        <p>Математика и русский язык для учеников 1–4 классов. Спокойно, понятно, в темпе ребёнка.</p>
-      </div>
-      <div>
-        <h4>Разделы</h4>
-        <div class="foot-links">
-          <a href="#winter">Новогодняя открытка</a>
-          <a href="#programs">Программы по классам</a>
-          <a href="#method">Как проходят занятия</a>
-          <a href="#reviews">Отзывы родителей</a>
-          <a href="#diary">Дневник педагога</a>
-          <a href="#price">Форматы и стоимость</a>
-        </div>
-      </div>
-      <div>
-        <h4>Контакты</h4>
-        <div class="foot-links">
-          <span>г. Архангельск, ул. Серафимовича, 13</span>
-          <span>пн–сб · 10:00–19:00</span>
-          <a data-vk href="https://vk.com/" target="_blank" rel="noopener">Личные сообщения ВК ↗</a>
-          <a href="#contact">Записаться на диагностику</a>
-        </div>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© <span id="year">2026</span> «На пятёрку» · Архангельск</span>
-      <span class="foot-heart">сделано с ❤️, красной ручкой и снежинками ❄</span>
-    </div>
-  </div>
+<div class="container">
+<div class="foot-grid">
+<div class="foot-brand">
+<span class="brand-name" style="font-family:var(--font-d);font-weight:900;font-size:22px">на пятёрку</span><br>
+<span class="brand-sub" style="font-family:var(--font-h);font-size:18px">Анастасия Александровна · репетитор начальных классов</span>
+<p>Математика и русский язык для учеников 1–4 классов, подготовка к школе для дошкольников. Спокойно, понятно, в темпе ребёнка.</p>
+</div>
+<div>
+<h4>Разделы</h4>
+<div class="foot-links">
+<a href="#winter">Новогодняя открытка</a>
+<a href="#programs">Программы по классам</a>
+<a href="#method">Как проходят занятия</a>
+<a href="#reviews">Отзывы родителей</a>
+<a href="#diary">Дневник педагога</a>
+<a href="#price">Форматы и стоимость</a>
+</div>
+</div>
+<div>
+<h4>Контакты</h4>
+<div class="foot-links">
+<span>г. Архангельск, ул. Серафимовича, 13</span>
+<span>пн–сб · 10:00–19:00</span>
+<a data-vk href="https://vk.com/" target="_blank" rel="noopener">Личные сообщения ВК ↗</a>
+<a href="https://flamingo29.ru" target="_blank" rel="noopener">Партнёр: центр «Фламинго» ↗</a>
+<a href="#contact">Записаться на диагностику</a>
+</div>
+</div>
+</div>
+<div class="foot-bottom">
+<span>© <span id="year">2026</span> «На пятёрку» · Архангельск</span>
+<span class="foot-heart">сделано с ❤️, красной ручкой и снежинками ❄</span>
+</div>
+</div>
 </footer>
-
 <button id="toTop" type="button" aria-label="Наверх"><svg viewBox="0 0 24 24"><use href="#i-up"/></svg></button>
 <div id="toast" role="status"></div>
-
 <script>
 (() => {
 'use strict';
@@ -1325,112 +1370,110 @@ const $  = (s, c = document) => c.querySelector(s);
 const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const store = {
-  get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } },
-  set(k, v){ try { localStorage.setItem(k, v); } catch(e){} }
+get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } },
+set(k, v){ try { localStorage.setItem(k, v); } catch(e){} }
 };
 $$('[data-vk]').forEach(a => a.href = VK_PROFILE_URL);
 $('#shareVk').href = 'https://vk.com/share.php?url=' + encodeURIComponent(location.href) +
-  '&title=' + encodeURIComponent('«На пятёрку» — репетитор по математике и русскому, 1–4 классы, Архангельск');
+'&title=' + encodeURIComponent('«На пятёрку» — репетитор по математике и русскому, 1–4 классы, Архангельск');
 $('#year').textContent = new Date().getFullYear();
 $('#heroDate').textContent = new Date().toLocaleDateString('ru-RU', { day:'numeric', month:'long' });
 const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>';
 $$('.rev-stars[data-stars]').forEach(el => { el.innerHTML = STAR.repeat(+el.dataset.stars || 5); });
-
 /* ---------- звук ---------- */
 let soundOn = store.get('np_sound') !== '0';
 const soundBtn = $('#soundToggle');
 let actx = null, noiseBuf = null;
 function ctx(){
-  if (!soundOn) return null;
-  try {
-    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
-    if (actx.state === 'suspended') actx.resume();
-    return actx;
-  } catch(e){ return null; }
+if (!soundOn) return null;
+try {
+actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+if (actx.state === 'suspended') actx.resume();
+return actx;
+} catch(e){ return null; }
 }
 function tone(f, d = .15, type = 'sine', at = 0, g = .07, f2){
-  const c = ctx(); if (!c) return;
-  const t = c.currentTime + at, o = c.createOscillator(), v = c.createGain();
-  o.type = type; o.frequency.setValueAtTime(f, t);
-  if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + d);
-  v.gain.setValueAtTime(.0001, t);
-  v.gain.exponentialRampToValueAtTime(g, t + .015);
-  v.gain.exponentialRampToValueAtTime(.0001, t + d);
-  o.connect(v); v.connect(c.destination); o.start(t); o.stop(t + d + .05);
+const c = ctx(); if (!c) return;
+const t = c.currentTime + at, o = c.createOscillator(), v = c.createGain();
+o.type = type; o.frequency.setValueAtTime(f, t);
+if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + d);
+v.gain.setValueAtTime(.0001, t);
+v.gain.exponentialRampToValueAtTime(g, t + .015);
+v.gain.exponentialRampToValueAtTime(.0001, t + d);
+o.connect(v); v.connect(c.destination); o.start(t); o.stop(t + d + .05);
 }
 function scratch(at = 0, d = .12, f = 1900, g = .09){
-  const c = ctx(); if (!c) return;
-  if (!noiseBuf){
-    noiseBuf = c.createBuffer(1, c.sampleRate * .25, c.sampleRate);
-    const ch = noiseBuf.getChannelData(0);
-    for (let i = 0; i < ch.length; i++) ch[i] = Math.random() * 2 - 1;
-  }
-  const t = c.currentTime + at, s = c.createBufferSource(), bp = c.createBiquadFilter(), v = c.createGain();
-  s.buffer = noiseBuf; bp.type = 'bandpass'; bp.frequency.value = f; bp.Q.value = .9;
-  v.gain.setValueAtTime(.0001, t);
-  v.gain.exponentialRampToValueAtTime(g, t + .02);
-  v.gain.exponentialRampToValueAtTime(.0001, t + d);
-  s.connect(bp); bp.connect(v); v.connect(c.destination); s.start(t); s.stop(t + d + .05);
+const c = ctx(); if (!c) return;
+if (!noiseBuf){
+noiseBuf = c.createBuffer(1, c.sampleRate * .25, c.sampleRate);
+const ch = noiseBuf.getChannelData(0);
+for (let i = 0; i < ch.length; i++) ch[i] = Math.random() * 2 - 1;
+}
+const t = c.currentTime + at, s = c.createBufferSource(), bp = c.createBiquadFilter(), v = c.createGain();
+s.buffer = noiseBuf; bp.type = 'bandpass'; bp.frequency.value = f; bp.Q.value = .9;
+v.gain.setValueAtTime(.0001, t);
+v.gain.exponentialRampToValueAtTime(g, t + .02);
+v.gain.exponentialRampToValueAtTime(.0001, t + d);
+s.connect(bp); bp.connect(v); v.connect(c.destination); s.start(t); s.stop(t + d + .05);
 }
 function bell(f, at = 0, d = .6, g = .05){
-  const c = ctx(); if (!c) return;
-  const t = c.currentTime + at;
-  [[f,'triangle',g],[f*2.01,'sine',g*.3]].forEach(([fr,ty,gg]) => {
-    const o = c.createOscillator(), v = c.createGain();
-    o.type = ty; o.frequency.value = fr;
-    v.gain.setValueAtTime(.0001, t);
-    v.gain.exponentialRampToValueAtTime(gg, t + .008);
-    v.gain.exponentialRampToValueAtTime(.0001, t + d);
-    o.connect(v); v.connect(c.destination); o.start(t); o.stop(t + d + .05);
-  });
+const c = ctx(); if (!c) return;
+const t = c.currentTime + at;
+[[f,'triangle',g],[f*2.01,'sine',g*.3]].forEach(([fr,ty,gg]) => {
+const o = c.createOscillator(), v = c.createGain();
+o.type = ty; o.frequency.value = fr;
+v.gain.setValueAtTime(.0001, t);
+v.gain.exponentialRampToValueAtTime(gg, t + .008);
+v.gain.exponentialRampToValueAtTime(.0001, t + d);
+o.connect(v); v.connect(c.destination); o.start(t); o.stop(t + d + .05);
+});
 }
 const sfx = {
-  tick(){ tone(840, .06, 'square', 0, .04); },
-  pop(f = 600){ tone(f, .09, 'triangle', 0, .06, f * 1.4); },
-  scribble(){ scratch(); },
-  stamp(){ tone(150, .14, 'sine', 0, .16, 90); scratch(0, .08, 600, .1); },
-  chime(){ tone(660, .16, 'triangle', 0, .07); tone(880, .22, 'triangle', .12, .07); },
-  fanfare(){ [523, 659, 784, 1047].forEach((f, i) => tone(f, .14, 'triangle', i * .09, .06)); },
-  bell(f){ bell(f, 0, .7, .05); },
-  crunch(){ scratch(0, .18, 520, .05); scratch(.06, .12, 900, .03); }
+tick(){ tone(840, .06, 'square', 0, .04); },
+pop(f = 600){ tone(f, .09, 'triangle', 0, .06, f * 1.4); },
+scribble(){ scratch(); },
+stamp(){ tone(150, .14, 'sine', 0, .16, 90); scratch(0, .08, 600, .1); },
+chime(){ tone(660, .16, 'triangle', 0, .07); tone(880, .22, 'triangle', .12, .07); },
+fanfare(){ [523, 659, 784, 1047].forEach((f, i) => tone(f, .14, 'triangle', i * .09, .06)); },
+bell(f){ bell(f, 0, .7, .05); },
+crunch(){ scratch(0, .18, 520, .05); scratch(.06, .12, 900, .03); }
 };
 /* тихие колокольчики: музыкальная шкатулка */
 const MELODY = [[329.63,.3],[329.63,.3],[329.63,.6],[329.63,.3],[329.63,.3],[329.63,.6],[329.63,.3],[392,.3],[261.63,.35],[293.66,.35],[329.63,1.1]];
 let bellsTimer = null, gestured = false;
 function bellsPhrase(){
-  bellsTimer = null;
-  if (!soundOn || document.hidden) return;
-  const c = ctx(); if (!c) return;
-  let t = .1;
-  MELODY.forEach(([f, d]) => { bell(f, t, Math.min(d + .35, 1.2), .028); t += d + .07; });
-  bellsTimer = setTimeout(bellsPhrase, (t + 9) * 1000);
+bellsTimer = null;
+if (!soundOn || document.hidden) return;
+const c = ctx(); if (!c) return;
+let t = .1;
+MELODY.forEach(([f, d]) => { bell(f, t, Math.min(d + .35, 1.2), .028); t += d + .07; });
+bellsTimer = setTimeout(bellsPhrase, (t + 9) * 1000);
 }
-function startBells(){ if (reduced === false && soundOn && gestured && !bellsTimer && !document.hidden) bellsTimer = setTimeout(bellsPhrase, 600); }
+function startBells(){ if (!reduced && soundOn && gestured && !bellsTimer && !document.hidden) bellsTimer = setTimeout(bellsPhrase, 600); }
 function stopBells(){ if (bellsTimer){ clearTimeout(bellsTimer); bellsTimer = null; } }
 function firstGesture(){ if (gestured) return; gestured = true; startBells(); }
 ['pointerdown','keydown'].forEach(ev => addEventListener(ev, firstGesture, { once:true, passive:true }));
 function paintSound(){
-  soundBtn.setAttribute('aria-pressed', String(soundOn));
-  soundBtn.classList.toggle('muted', !soundOn);
-  soundBtn.title = soundOn ? 'Звук включён — выключить' : 'Звук выключен — включить';
+soundBtn.setAttribute('aria-pressed', String(soundOn));
+soundBtn.classList.toggle('muted', !soundOn);
+soundBtn.title = soundOn ? 'Звук включён — выключить' : 'Звук выключен — включить';
 }
 soundBtn.addEventListener('click', () => {
-  soundOn = !soundOn; store.set('np_sound', soundOn ? '1' : '0');
-  paintSound();
-  if (soundOn){ sfx.tick(); sfx.crunch(); startBells(); } else stopBells();
+soundOn = !soundOn; store.set('np_sound', soundOn ? '1' : '0');
+paintSound();
+if (soundOn){ sfx.tick(); sfx.crunch(); startBells(); } else stopBells();
 });
 paintSound();
-
 /* ---------- шапка ---------- */
 const header = $('#siteHeader'), progress = $('#scrollProgress'), toTop = $('#toTop');
 let sTick = false;
 function onScroll(){
-  const y = scrollY;
-  header.classList.toggle('scrolled', y > 10);
-  const h = document.documentElement.scrollHeight - innerHeight;
-  progress.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, y / h) : 0) + ')';
-  toTop.classList.toggle('show', y > 700);
-  sTick = false;
+const y = scrollY;
+header.classList.toggle('scrolled', y > 10);
+const h = document.documentElement.scrollHeight - innerHeight;
+progress.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, y / h) : 0) + ')';
+toTop.classList.toggle('show', y > 700);
+sTick = false;
 }
 addEventListener('scroll', () => { if (!sTick){ sTick = true; requestAnimationFrame(onScroll); } }, { passive:true });
 onScroll();
@@ -1438,274 +1481,281 @@ toTop.addEventListener('click', () => scrollTo({ top:0, behavior: reduced ? 'aut
 const burger = $('#navToggle'), nav = $('#mainNav');
 function closeMenu(){ nav.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
 burger.addEventListener('click', () => {
-  const open = nav.classList.toggle('open');
-  burger.classList.toggle('open', open);
-  burger.setAttribute('aria-expanded', String(open));
+const open = nav.classList.toggle('open');
+burger.classList.toggle('open', open);
+burger.setAttribute('aria-expanded', String(open));
 });
 $$('#mainNav a').forEach(a => a.addEventListener('click', closeMenu));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
 const spyLinks = $$('.nav-link'), spyMap = {};
 spyLinks.forEach(l => spyMap[l.dataset.spy] = l);
 if ('IntersectionObserver' in window){
-  const spyIO = new IntersectionObserver(es => {
-    es.forEach(en => {
-      if (en.isIntersecting){
-        spyLinks.forEach(l => l.classList.remove('active'));
-        const l = spyMap[en.target.id]; if (l) l.classList.add('active');
-      }
-    });
-  }, { rootMargin:'-40% 0px -55% 0px' });
-  Object.keys(spyMap).forEach(id => { const s = document.getElementById(id); if (s) spyIO.observe(s); });
+const spyIO = new IntersectionObserver(es => {
+es.forEach(en => {
+if (en.isIntersecting){
+spyLinks.forEach(l => l.classList.remove('active'));
+const l = spyMap[en.target.id]; if (l) l.classList.add('active');
+}
+});
+}, { rootMargin:'-40% 0px -55% 0px' });
+Object.keys(spyMap).forEach(id => { const s = document.getElementById(id); if (s) spyIO.observe(s); });
 }
 let countersDone = false;
 function runCounters(row){
-  if (countersDone) return; countersDone = true;
-  $$('.counter', row).forEach(el => {
-    const target = +el.dataset.count;
-    if (reduced){ el.textContent = target; return; }
-    const t0 = performance.now(), dur = 1200;
-    const step = n => {
-      const p = Math.min(1, (n - t0) / dur);
-      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
-      if (p < 1) requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
-  });
+if (countersDone) return; countersDone = true;
+$$('.counter', row).forEach(el => {
+const target = +el.dataset.count;
+if (reduced){ el.textContent = target; return; }
+const t0 = performance.now(), dur = 1200;
+const step = n => {
+const p = Math.min(1, (n - t0) / dur);
+el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+if (p < 1) requestAnimationFrame(step);
+};
+requestAnimationFrame(step);
+});
 }
 function activate(el){
-  el.classList.add('in');
-  if (el.id === 'progressCard') el.classList.add('chart-in');
-  if (el.classList.contains('stats-row')) runCounters(el);
+el.classList.add('in');
+if (el.id === 'progressCard') el.classList.add('chart-in');
+if (el.classList.contains('stats-row')) runCounters(el);
 }
 const revealEls = $$('.reveal');
 if ('IntersectionObserver' in window && !reduced){
-  const io = new IntersectionObserver(es => {
-    es.forEach(en => { if (en.isIntersecting){ activate(en.target); io.unobserve(en.target); } });
-  }, { threshold:.15, rootMargin:'0px 0px -6% 0px' });
-  revealEls.forEach(el => io.observe(el));
+const io = new IntersectionObserver(es => {
+es.forEach(en => { if (en.isIntersecting){ activate(en.target); io.unobserve(en.target); } });
+}, { threshold:.15, rootMargin:'0px 0px -6% 0px' });
+revealEls.forEach(el => io.observe(el));
 } else revealEls.forEach(activate);
 setTimeout(() => $('#hero').classList.add('ready'), reduced ? 0 : 250);
 const hero = $('#hero'), doodles = $$('.doodle', hero);
 if (matchMedia('(pointer:fine)').matches && !reduced){
-  let px = 0, py = 0, pTick = false;
-  hero.addEventListener('pointermove', e => {
-    const r = hero.getBoundingClientRect();
-    px = (e.clientX - r.left) / r.width - .5;
-    py = (e.clientY - r.top) / r.height - .5;
-    if (!pTick){
-      pTick = true;
-      requestAnimationFrame(() => {
-        doodles.forEach(d => {
-          const k = +d.dataset.depth || 1;
-          d.style.transform = 'translate(' + (px * 18 * k) + 'px,' + (py * 14 * k) + 'px)';
-        });
-        pTick = false;
-      });
-    }
-  });
+let px = 0, py = 0, pTick = false;
+hero.addEventListener('pointermove', e => {
+const r = hero.getBoundingClientRect();
+px = (e.clientX - r.left) / r.width - .5;
+py = (e.clientY - r.top) / r.height - .5;
+if (!pTick){
+pTick = true;
+requestAnimationFrame(() => {
+doodles.forEach(d => {
+const k = +d.dataset.depth || 1;
+d.style.transform = 'translate(' + (px * 18 * k) + 'px,' + (py * 14 * k) + 'px)';
+});
+pTick = false;
+});
 }
-
+});
+}
 /* ---------- тетрадь ---------- */
 const nb = $('#notebook'), checkBtn = $('#checkBtn'), checkLabel = $('#checkBtnLabel');
 const capB = $('#capBefore'), capA = $('#capAfter'), host = $('#confettiHost');
 let nbTimers = [], checked = false, busy = false;
 function resetNb(){
-  nbTimers.forEach(clearTimeout); nbTimers = [];
-  nb.classList.remove('checked'); checked = false;
-  capB.hidden = false; capA.hidden = true;
-  checkLabel.textContent = 'Проверить тетрадь'; host.innerHTML = '';
+nbTimers.forEach(clearTimeout); nbTimers = [];
+nb.classList.remove('checked'); checked = false;
+capB.hidden = false; capA.hidden = true;
+checkLabel.textContent = 'Проверить тетрадь'; host.innerHTML = '';
 }
 function burst(){
-  if (reduced) return;
-  const colors = ['#E03131','#2B4FD8','#FFC53D','#2E9E5B','#F0619E','#38A7E8'];
-  const glyphs = ['★','＋','5','✦','✓','❄'];
-  for (let i = 0; i < 16; i++){
-    const s = document.createElement('span');
-    s.className = 'confetti'; s.textContent = glyphs[i % glyphs.length];
-    s.style.color = colors[i % colors.length];
-    const a = Math.random() * Math.PI * 2, r = 60 + Math.random() * 90;
-    s.style.setProperty('--tx', Math.cos(a) * r + 'px');
-    s.style.setProperty('--ty', (Math.sin(a) * r - 40) + 'px');
-    s.style.setProperty('--rr', (Math.random() * 260 - 130) + 'deg');
-    s.style.left = (70 + Math.random() * 10) + '%';
-    s.style.top  = (72 + Math.random() * 8) + '%';
-    host.appendChild(s);
-    s.addEventListener('animationend', () => s.remove());
-  }
+if (reduced) return;
+const colors = ['#E03131','#2B4FD8','#FFC53D','#2E9E5B','#F0619E','#38A7E8'];
+const glyphs = ['★','＋','5','✦','✓','❄'];
+for (let i = 0; i < 16; i++){
+const s = document.createElement('span');
+s.className = 'confetti'; s.textContent = glyphs[i % glyphs.length];
+s.style.color = colors[i % colors.length];
+const a = Math.random() * Math.PI * 2, r = 60 + Math.random() * 90;
+s.style.setProperty('--tx', Math.cos(a) * r + 'px');
+s.style.setProperty('--ty', (Math.sin(a) * r - 40) + 'px');
+s.style.setProperty('--rr', (Math.random() * 260 - 130) + 'deg');
+s.style.left = (70 + Math.random() * 10) + '%';
+s.style.top  = (72 + Math.random() * 8) + '%';
+host.appendChild(s);
+s.addEventListener('animationend', () => s.remove());
+}
 }
 function finishCheck(){
-  capB.hidden = true; capA.hidden = false;
-  checkLabel.textContent = 'Проверить ещё раз';
-  checkBtn.disabled = false; busy = false; checked = true;
+capB.hidden = true; capA.hidden = false;
+checkLabel.textContent = 'Проверить ещё раз';
+checkBtn.disabled = false; busy = false; checked = true;
 }
 function runCheck(){
-  if (busy) return;
-  if (checked) resetNb();
-  busy = true; checkBtn.disabled = true;
-  nb.classList.add('checked');
-  if (reduced){ finishCheck(); sfx.chime(); return; }
-  const seq = [
-    [100,  () => sfx.scribble()],
-    [400,  () => sfx.pop(520)],
-    [740,  () => sfx.tick()],
-    [1080, () => sfx.scribble()],
-    [1340, () => sfx.pop(620)],
-    [1700, () => sfx.tick()],
-    [2170, () => sfx.stamp()],
-    [2280, burst],
-    [2400, () => sfx.chime()],
-    [2550, finishCheck]
-  ];
-  seq.forEach(([t, f]) => nbTimers.push(setTimeout(f, t)));
+if (busy) return;
+if (checked) resetNb();
+busy = true; checkBtn.disabled = true;
+nb.classList.add('checked');
+if (reduced){ finishCheck(); sfx.chime(); return; }
+const seq = [
+[100,  () => sfx.scribble()],
+[400,  () => sfx.pop(520)],
+[740,  () => sfx.tick()],
+[1080, () => sfx.scribble()],
+[1340, () => sfx.pop(620)],
+[1700, () => sfx.tick()],
+[2170, () => sfx.stamp()],
+[2280, burst],
+[2400, () => sfx.chime()],
+[2550, finishCheck]
+];
+seq.forEach(([t, f]) => nbTimers.push(setTimeout(f, t)));
 }
 checkBtn.addEventListener('click', runCheck);
-
 /* ---------- программы ---------- */
 const PROGRAMS = {
-  1:{ math:{ topics:['Счёт в пределах 10 и 20, состав числа','Сложение и вычитание через десяток','Простые задачи: условие, вопрос, ответ','Фигуры и величины вокруг нас'],
-      out:'К концу года ребёнок считает уверенно и не боится задач.' },
-     rus:{ topics:['Письмо букв и цифр: каллиграфия без слёз','Звуки и буквы, ударение, слоги','Списывание и письмо под диктовку','Жи–ши, ча–ща, чу–щу — первые правила'],
-      out:'Аккуратная тетрадь и первые диктанты без страха.' } },
-  2:{ math:{ topics:['Сложение и вычитание в столбик','Таблица умножения: понимаем, а не зубрим','Задачи в два действия','Порядок действий и скобки'],
-      out:'Счёт становится автоматическим, задачи — понятными.' },
-     rus:{ topics:['Безударные гласные в корне: проверяем!','Парные согласные и словарные слова','Главные члены предложения','Текст: заголовок и красная строка'],
-      out:'Ребёнок пишет грамотнее и видит «опасные места» в словах.' } },
-  3:{ math:{ topics:['Таблица умножения и деление — до автоматизма','Внетабличное умножение, деление с остатком','Уравнения и числовые выражения','Задачи на цену, количество, стоимость'],
-      out:'Ребёнок держит темп класса и учится проверять себя сам.' },
-     rus:{ topics:['Состав слова: корень, приставка, суффикс','Части речи и их вопросы','Падежи — на живых примерах','Разбор предложения по членам'],
-      out:'Правила перестают быть набором слов — они начинают работать.' } },
-  4:{ math:{ topics:['Многозначные числа и письменные приёмы','Задачи на движение: скорость, время, расстояние','Доли и дроби — наглядно, на пицце и шоколадке','Подготовка к ВПР без паники'],
-      out:'Спокойно выходим на ВПР и переходим в 5 класс без страха перед математикой.' },
-     rus:{ topics:['Спряжение глаголов: I и II — без путаницы','Однородные члены и запятые','Полный разбор предложения','Диктанты и подготовка к ВПР'],
-      out:'Грамотное письмо и спокойная голова перед контрольной.' } }
+0:{ math:{ topics:['Состав числа и счёт: сложение и вычитание','Арифметические и логические задачи','Элементарная геометрия: формы и фигуры','Память, внимание и дедукция — через игру'],
+out:'Логика, дедукция и творческие способности растут из правильно заданных вопросов.' },
+rus:{ topics:['Обучение чтению: буквы → слоги → слова','Подготовка руки к письму: штриховка, обводка, нажим','Развитие речи: учимся отвечать на вопросы педагога','В группе: слышать и слушать учителя, работать вместе'],
+out:'Комплексное занятие: чтение, речь, логика, математика и рука к письму — всё в одном ритме.' } },
+1:{ math:{ topics:['Счёт в пределах 10 и 20, состав числа','Сложение и вычитание через десяток','Простые задачи: условие, вопрос, ответ','Фигуры и величины вокруг нас'],
+out:'К концу года ребёнок считает уверенно и не боится задач.' },
+rus:{ topics:['Письмо букв и цифр: каллиграфия без слёз','Звуки и буквы, ударение, слоги','Списывание и письмо под диктовку','Жи–ши, ча–ща, чу–щу — первые правила'],
+out:'Аккуратная тетрадь и первые диктанты без страха.' } },
+2:{ math:{ topics:['Сложение и вычитание в столбик','Таблица умножения: понимаем, а не зубрим','Задачи в два действия','Порядок действий и скобки'],
+out:'Счёт становится автоматическим, задачи — понятными.' },
+rus:{ topics:['Безударные гласные в корне: проверяем!','Парные согласные и словарные слова','Главные члены предложения','Текст: заголовок и красная строка'],
+out:'Ребёнок пишет грамотнее и видит «опасные места» в словах.' } },
+3:{ math:{ topics:['Таблица умножения и деление — до автоматизма','Внетабличное умножение, деление с остатком','Уравнения и числовые выражения','Задачи на цену, количество, стоимость'],
+out:'Ребёнок держит темп класса и учится проверять себя сам.' },
+rus:{ topics:['Состав слова: корень, приставка, суффикс','Части речи и их вопросы','Падежи — на живых примерах','Разбор предложения по членам'],
+out:'Правила перестают быть набором слов — они начинают работать.' } },
+4:{ math:{ topics:['Многозначные числа и письменные приёмы','Задачи на движение: скорость, время, расстояние','Доли и дроби — наглядно, на пицце и шоколадке','Подготовка к ВПР без паники'],
+out:'Спокойно выходим на ВПР и переходим в 5 класс без страха перед математикой.' },
+rus:{ topics:['Спряжение глаголов: I и II — без путаницы','Однородные члены и запятые','Полный разбор предложения','Диктанты и подготовка к ВПР'],
+out:'Грамотное письмо и спокойная голова перед контрольной.' } }
 };
 const DIAG = {
-  1:['Счёт в пределах 10 и 20','Состав числа','Задачи в одно действие','Письмо букв и цифр','Списывание без ошибок','Звуки и буквы'],
-  2:['Столбик: сложение и вычитание','Таблица умножения','Задачи в два действия','Безударные гласные','Парные согласные','Словарные слова'],
-  3:['Умножение и деление вне таблицы','Деление с остатком','Уравнения','Состав слова','Части речи','Падежи'],
-  4:['Многозначные числа','Задачи на движение','Доли и дроби','Разбор предложения','Спряжение глаголов','Подготовка к ВПР']
+0:['Пока не знает буквы','Трудно удерживать внимание','Не отвечает на вопросы взрослого','Слабая моторика руки','Не считает в пределах 10','Трудно работать в группе'],
+1:['Счёт в пределах 10 и 20','Состав числа','Задачи в одно действие','Письмо букв и цифр','Списывание без ошибок','Звуки и буквы'],
+2:['Столбик: сложение и вычитание','Таблица умножения','Задачи в два действия','Безударные гласные','Парные согласные','Словарные слова'],
+3:['Умножение и деление вне таблицы','Деление с остатком','Уравнения','Состав слова','Части речи','Падежи'],
+4:['Многозначные числа','Задачи на движение','Доли и дроби','Разбор предложения','Спряжение глаголов','Подготовка к ВПР']
 };
 let cls = 2;
-const diagSel = { 1:new Set(), 2:new Set(), 3:new Set(), 4:new Set() };
+const diagSel = { 0:new Set(), 1:new Set(), 2:new Set(), 3:new Set(), 4:new Set() };
 const chips = $$('.class-chip'), fClass = $('#fClass');
 const mathList = $('#mathList'), rusList = $('#rusList');
 const mathOut = $('#mathOutcome'), rusOut = $('#rusOutcome');
 const mBadge = $('#mathClassBadge'), rBadge = $('#rusClassBadge');
+const mTitle = $('#mathTitle'), rTitle = $('#rusTitle');
 const diagWrap = $('#diagChips'), diagCount = $('#diagCount');
 const li = t => '<li><svg class="li-check" viewBox="0 0 24 24"><use href="#i-check"/></svg><span>' + t + '</span></li>';
+const clsLabel = c => c === 0 ? 'до школы' : c + ' кл';
 const totalDiag = () => Object.values(diagSel).reduce((n, s) => n + s.size, 0);
 function paintCount(){
-  const n = totalDiag();
-  diagCount.textContent = n ? 'Отмечено: ' + n : 'Пока ничего не отмечено';
+const n = totalDiag();
+diagCount.textContent = n ? 'Отмечено: ' + n : 'Пока ничего не отмечено';
 }
 function renderDiag(){
-  diagWrap.innerHTML = DIAG[cls].map(t =>
-    '<button type="button" class="diag-chip' + (diagSel[cls].has(t) ? ' on' : '') + '" data-label="' + t + '"><span class="dc-box" aria-hidden="true">✓</span>' + t + '</button>'
-  ).join('');
+diagWrap.innerHTML = DIAG[cls].map(t =>
+'<button type="button" class="diag-chip' + (diagSel[cls].has(t) ? ' on' : '') + '" data-label="' + t + '"><span class="dc-box" aria-hidden="true">✓</span>' + t + '</button>'
+).join('');
 }
 function renderTags(){
-  const box = $('#formTags'), parts = [];
-  for (const c of [1,2,3,4]) diagSel[c].forEach(t =>
-    parts.push('<button type="button" class="ftag" data-class="' + c + '" data-label="' + t + '">' + t + ' · ' + c + ' кл <span aria-hidden="true">×</span></button>')
-  );
-  box.innerHTML = parts.length ? parts.join('') :
-    '<span class="ftag-empty">Пусто. Отметьте трудности в разделе «Программы» — они появятся здесь.</span>';
+const box = $('#formTags'), parts = [];
+for (const c of [0,1,2,3,4]) diagSel[c].forEach(t =>
+parts.push('<button type="button" class="ftag" data-class="' + c + '" data-label="' + t + '">' + t + ' · ' + clsLabel(c) + ' <span aria-hidden="true">×</span></button>')
+);
+box.innerHTML = parts.length ? parts.join('') :
+'<span class="ftag-empty">Пусто. Отметьте трудности в разделе «Программы» — они появятся здесь.</span>';
 }
 function setClass(c, fromForm){
-  cls = +c;
-  chips.forEach(ch => {
-    const on = +ch.dataset.class === cls;
-    ch.classList.toggle('active', on);
-    ch.setAttribute('aria-pressed', String(on));
-  });
-  if (!fromForm) fClass.value = String(cls);
-  const P = PROGRAMS[cls], wrap = $('#programCards');
-  wrap.classList.add('swapping');
-  setTimeout(() => {
-    mathList.innerHTML = P.math.topics.map(li).join('');
-    rusList.innerHTML  = P.rus.topics.map(li).join('');
-    mathOut.textContent = P.math.out; rusOut.textContent = P.rus.out;
-    mBadge.textContent = cls + ' класс'; rBadge.textContent = cls + ' класс';
-    renderDiag();
-    wrap.classList.remove('swapping');
-  }, reduced ? 0 : 170);
+cls = +c;
+chips.forEach(ch => {
+const on = +ch.dataset.class === cls;
+ch.classList.toggle('active', on);
+ch.setAttribute('aria-pressed', String(on));
+});
+if (!fromForm) fClass.value = String(cls);
+const P = PROGRAMS[cls], wrap = $('#programCards');
+wrap.classList.add('swapping');
+setTimeout(() => {
+mathList.innerHTML = P.math.topics.map(li).join('');
+rusList.innerHTML  = P.rus.topics.map(li).join('');
+mathOut.textContent = P.math.out; rusOut.textContent = P.rus.out;
+mTitle.textContent = cls === 0 ? 'Математика и логика' : 'Математика';
+rTitle.textContent = cls === 0 ? 'Чтение и письмо' : 'Русский язык';
+mBadge.textContent = cls === 0 ? 'дошкольники' : cls + ' класс';
+rBadge.textContent = cls === 0 ? 'дошкольники' : cls + ' класс';
+renderDiag();
+wrap.classList.remove('swapping');
+}, reduced ? 0 : 170);
 }
 chips.forEach(ch => ch.addEventListener('click', () => {
-  if (+ch.dataset.class !== cls){ sfx.tick(); setClass(ch.dataset.class); }
+if (+ch.dataset.class !== cls){ sfx.tick(); setClass(ch.dataset.class); }
 }));
 fClass.addEventListener('change', () => setClass(fClass.value, true));
 diagWrap.addEventListener('click', e => {
-  const b = e.target.closest('.diag-chip'); if (!b) return;
-  const t = b.dataset.label, s = diagSel[cls];
-  if (s.has(t)){ s.delete(t); b.classList.remove('on'); }
-  else { s.add(t); b.classList.add('on'); sfx.tick(); }
-  paintCount(); renderTags();
+const b = e.target.closest('.diag-chip'); if (!b) return;
+const t = b.dataset.label, s = diagSel[cls];
+if (s.has(t)){ s.delete(t); b.classList.remove('on'); }
+else { s.add(t); b.classList.add('on'); sfx.tick(); }
+paintCount(); renderTags();
 });
 $('#formTags').addEventListener('click', e => {
-  const b = e.target.closest('.ftag'); if (!b) return;
-  const c = +b.dataset.class, t = b.dataset.label;
-  diagSel[c].delete(t);
-  if (c === cls){
-    const chip = $$('.diag-chip', diagWrap).find(x => x.dataset.label === t);
-    if (chip) chip.classList.remove('on');
-  }
-  paintCount(); renderTags();
+const b = e.target.closest('.ftag'); if (!b) return;
+const c = +b.dataset.class, t = b.dataset.label;
+diagSel[c].delete(t);
+if (c === cls){
+const chip = $$('.diag-chip', diagWrap).find(x => x.dataset.label === t);
+if (chip) chip.classList.remove('on');
+}
+paintCount(); renderTags();
 });
 function pulseForm(){
-  const card = $('#formCard');
-  card.classList.remove('pulse'); void card.offsetWidth; card.classList.add('pulse');
+const card = $('#formCard');
+card.classList.remove('pulse'); void card.offsetWidth; card.classList.add('pulse');
 }
 function goContact(){
-  document.getElementById('contact').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
+document.getElementById('contact').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
 }
 $('#diagToForm').addEventListener('click', () => { renderTags(); goContact(); pulseForm(); sfx.tick(); });
 setClass(2); paintCount(); renderTags();
 const subj = new Set(['math','rus']);
 $$('.subj-chip').forEach(b => b.addEventListener('click', () => {
-  const k = b.dataset.subj;
-  if (subj.has(k)){
-    if (subj.size === 1){ b.classList.add('deny'); setTimeout(() => b.classList.remove('deny'), 400); return; }
-    subj.delete(k); b.classList.remove('on'); b.setAttribute('aria-pressed','false');
-  } else { subj.add(k); b.classList.add('on'); b.setAttribute('aria-pressed','true'); sfx.tick(); }
+const k = b.dataset.subj;
+if (subj.has(k)){
+if (subj.size === 1){ b.classList.add('deny'); setTimeout(() => b.classList.remove('deny'), 400); return; }
+subj.delete(k); b.classList.remove('on'); b.setAttribute('aria-pressed','false');
+} else { subj.add(k); b.classList.add('on'); b.setAttribute('aria-pressed','true'); sfx.tick(); }
 }));
 $$('.pick-format').forEach(b => b.addEventListener('click', () => {
-  $('#fFormat').value = b.dataset.format; goContact(); pulseForm(); sfx.tick();
+$('#fFormat').value = b.dataset.format; goContact(); pulseForm(); sfx.tick();
 }));
 const range = $('#blendRange'), bc = $('#blendClassic'), bp = $('#blendPlay');
 const ph = $('#blendPhrase'), fill = $('#blendFill');
 const cardC = $('#cardClassic'), cardP = $('#cardPlay');
 function paintBlend(){
-  const v = +range.value;
-  bc.textContent = v + '%'; bp.textContent = (100 - v) + '%';
-  fill.style.width = v + '%';
-  ph.textContent = v < 30 ? 'Строгий ритм: счёт, диктанты, порядок. Для тех, кто любит систему.'
-    : v <= 65 ? 'Золотая середина: правило объясняем — и сразу закрепляем игрой.'
-    : 'Максимум игры: квесты, карточки, соревнования — чтобы зажечь интерес.';
-  cardC.style.rotate = (-v / 40) + 'deg';
-  cardP.style.rotate = ((100 - v) / 40) + 'deg';
-  cardC.style.opacity = String(.55 + v / 220);
-  cardP.style.opacity = String(.55 + (100 - v) / 220);
+const v = +range.value;
+bc.textContent = v + '%'; bp.textContent = (100 - v) + '%';
+fill.style.width = v + '%';
+ph.textContent = v < 30 ? 'Строгий ритм: счёт, диктанты, порядок. Для тех, кто любит систему.'
+: v <= 65 ? 'Золотая середина: правило объясняем — и сразу закрепляем игрой.'
+: 'Максимум игры: квесты, карточки, соревнования — чтобы зажечь интерес.';
+cardC.style.rotate = (-v / 40) + 'deg';
+cardP.style.rotate = ((100 - v) / 40) + 'deg';
+cardC.style.opacity = String(.55 + v / 220);
+cardP.style.opacity = String(.55 + (100 - v) / 220);
 }
 range.addEventListener('input', paintBlend);
 paintBlend();
-
 /* ---------- отзывы ---------- */
 const track = $('#revTrack'), vp = $('#revViewport'), slides = $$('.rev-slide', track);
 const dotsBox = $('#revDots'), N = slides.length;
 let idx = 0, auto = null, resumeT = null, drag = null;
 slides.forEach((s, i) => {
-  const d = document.createElement('button');
-  d.className = 'rev-dot'; d.type = 'button';
-  d.setAttribute('aria-label', 'Отзыв ' + (i + 1));
-  d.addEventListener('click', () => { go(i); userPause(); });
-  dotsBox.appendChild(d);
+const d = document.createElement('button');
+d.className = 'rev-dot'; d.type = 'button';
+d.setAttribute('aria-label', 'Отзыв ' + (i + 1));
+d.addEventListener('click', () => { go(i); userPause(); });
+dotsBox.appendChild(d);
 });
 const dots = $$('.rev-dot', dotsBox);
 function go(i){
-  idx = ((i % N) + N) % N;
-  track.style.transform = 'translateX(-' + idx * 100 + '%)';
-  dots.forEach((d, j) => d.classList.toggle('active', j === idx));
-  slides.forEach((s, j) => s.setAttribute('aria-hidden', String(j !== idx)));
+idx = ((i % N) + N) % N;
+track.style.transform = 'translateX(-' + idx * 100 + '%)';
+dots.forEach((d, j) => d.classList.toggle('active', j === idx));
+slides.forEach((s, j) => s.setAttribute('aria-hidden', String(j !== idx)));
 }
 function startAuto(){ if (reduced || auto) return; auto = setInterval(() => go(idx + 1), 6500); }
 function stopAuto(){ if (auto){ clearInterval(auto); auto = null; } }
@@ -1716,238 +1766,234 @@ vp.addEventListener('pointerenter', stopAuto);
 vp.addEventListener('pointerleave', () => { clearTimeout(resumeT); if (!drag) startAuto(); });
 document.addEventListener('visibilitychange', () => document.hidden ? stopAuto() : startAuto());
 vp.addEventListener('pointerdown', e => {
-  if (e.button !== undefined && e.button !== 0) return;
-  drag = { x:e.clientX, dx:0 };
-  track.style.transition = 'none';
-  try { vp.setPointerCapture(e.pointerId); } catch(err){}
-  stopAuto(); vp.classList.add('grabbing');
+if (e.button !== undefined && e.button !== 0) return;
+drag = { x:e.clientX, dx:0 };
+track.style.transition = 'none';
+try { vp.setPointerCapture(e.pointerId); } catch(err){}
+stopAuto(); vp.classList.add('grabbing');
 });
 vp.addEventListener('pointermove', e => {
-  if (!drag) return;
-  drag.dx = e.clientX - drag.x;
-  track.style.transform = 'translateX(calc(' + (-idx * 100) + '% + ' + drag.dx + 'px))';
+if (!drag) return;
+drag.dx = e.clientX - drag.x;
+track.style.transform = 'translateX(calc(' + (-idx * 100) + '% + ' + drag.dx + 'px))';
 });
 function endDrag(){
-  if (!drag) return;
-  const dx = drag.dx; drag = null;
-  track.style.transition = ''; vp.classList.remove('grabbing');
-  if (dx < -60) go(idx + 1); else if (dx > 60) go(idx - 1); else go(idx);
-  userPause();
+if (!drag) return;
+const dx = drag.dx; drag = null;
+track.style.transition = ''; vp.classList.remove('grabbing');
+if (dx < -60) go(idx + 1); else if (dx > 60) go(idx - 1); else go(idx);
+userPause();
 }
 vp.addEventListener('pointerup', endDrag);
 vp.addEventListener('pointercancel', endDrag);
 vp.addEventListener('keydown', e => {
-  if (e.key === 'ArrowLeft'){ go(idx - 1); userPause(); }
-  if (e.key === 'ArrowRight'){ go(idx + 1); userPause(); }
+if (e.key === 'ArrowLeft'){ go(idx - 1); userPause(); }
+if (e.key === 'ArrowRight'){ go(idx + 1); userPause(); }
 });
 go(0); startAuto();
-
 /* ---------- дневник ---------- */
 const dvp = $('#diaryViewport'), dtrack = $('#diaryTrack'), dslides = $$('.diary-slide', dtrack);
 const dDotsBox = $('#diaryDots'), dCount = $('#diaryCounter'), dN = dslides.length;
 let dIdx = 0, dDrag = null;
 dslides.forEach((s, i) => {
-  const b = document.createElement('button');
-  b.className = 'rev-dot'; b.type = 'button';
-  b.setAttribute('aria-label', 'Запись ' + (i + 1));
-  b.addEventListener('click', () => { dGo(i); sfx.tick(); });
-  dDotsBox.appendChild(b);
+const b = document.createElement('button');
+b.className = 'rev-dot'; b.type = 'button';
+b.setAttribute('aria-label', 'Запись ' + (i + 1));
+b.addEventListener('click', () => { dGo(i); sfx.tick(); });
+dDotsBox.appendChild(b);
 });
 const dDots = $$('.rev-dot', dDotsBox);
 function dGo(i){
-  dIdx = ((i % dN) + dN) % dN;
-  dtrack.style.transform = 'translateX(-' + dIdx * 100 + '%)';
-  dDots.forEach((d, j) => d.classList.toggle('active', j === dIdx));
-  dslides.forEach((s, j) => s.setAttribute('aria-hidden', String(j !== dIdx)));
-  dCount.textContent = (dIdx + 1) + ' / ' + dN;
+dIdx = ((i % dN) + dN) % dN;
+dtrack.style.transform = 'translateX(-' + dIdx * 100 + '%)';
+dDots.forEach((d, j) => d.classList.toggle('active', j === dIdx));
+dslides.forEach((s, j) => s.setAttribute('aria-hidden', String(j !== dIdx)));
+dCount.textContent = (dIdx + 1) + ' / ' + dN;
 }
 $('#diaryPrev').addEventListener('click', () => { dGo(dIdx - 1); sfx.tick(); });
 $('#diaryNext').addEventListener('click', () => { dGo(dIdx + 1); sfx.tick(); });
 dvp.addEventListener('pointerdown', e => {
-  if (e.button !== undefined && e.button !== 0) return;
-  if (e.target.closest('.dp-btn')) return;
-  dDrag = { x:e.clientX, dx:0 };
-  dtrack.style.transition = 'none';
-  try { dvp.setPointerCapture(e.pointerId); } catch(err){}
-  dvp.classList.add('grabbing');
+if (e.button !== undefined && e.button !== 0) return;
+if (e.target.closest('.dp-btn')) return;
+dDrag = { x:e.clientX, dx:0 };
+dtrack.style.transition = 'none';
+try { dvp.setPointerCapture(e.pointerId); } catch(err){}
+dvp.classList.add('grabbing');
 });
 dvp.addEventListener('pointermove', e => {
-  if (!dDrag) return;
-  dDrag.dx = e.clientX - dDrag.x;
-  dtrack.style.transform = 'translateX(calc(' + (-dIdx * 100) + '% + ' + dDrag.dx + 'px))';
+if (!dDrag) return;
+dDrag.dx = e.clientX - dDrag.x;
+dtrack.style.transform = 'translateX(calc(' + (-dIdx * 100) + '% + ' + dDrag.dx + 'px))';
 });
 function dEnd(){
-  if (!dDrag) return;
-  const dx = dDrag.dx; dDrag = null;
-  dtrack.style.transition = ''; dvp.classList.remove('grabbing');
-  if (dx < -60) dGo(dIdx + 1); else if (dx > 60) dGo(dIdx - 1); else dGo(dIdx);
+if (!dDrag) return;
+const dx = dDrag.dx; dDrag = null;
+dtrack.style.transition = ''; dvp.classList.remove('grabbing');
+if (dx < -60) dGo(dIdx + 1); else if (dx > 60) dGo(dIdx - 1); else dGo(dIdx);
 }
 dvp.addEventListener('pointerup', dEnd);
 dvp.addEventListener('pointercancel', dEnd);
 dvp.addEventListener('keydown', e => {
-  if (e.key === 'ArrowLeft') dGo(dIdx - 1);
-  if (e.key === 'ArrowRight') dGo(dIdx + 1);
+if (e.key === 'ArrowLeft') dGo(dIdx - 1);
+if (e.key === 'ArrowRight') dGo(dIdx + 1);
 });
 dGo(0);
 $$('.dphotos').forEach(box => {
-  const tr = $('.dphotos-track', box), phs = $$('.dphoto', box);
-  if (phs.length < 2) return;
-  let k = 0;
-  const nav2 = document.createElement('div'); nav2.className = 'dphotos-nav';
-  const prev = document.createElement('button'); prev.type = 'button'; prev.className = 'dp-btn';
-  prev.setAttribute('aria-label', 'Предыдущее фото');
-  prev.innerHTML = '<svg viewBox="0 0 24 24"><use href="#i-left"/></svg>';
-  const next = document.createElement('button'); next.type = 'button'; next.className = 'dp-btn';
-  next.setAttribute('aria-label', 'Следующее фото');
-  next.innerHTML = '<svg viewBox="0 0 24 24"><use href="#i-right"/></svg>';
-  const cnt = document.createElement('span'); cnt.className = 'dp-count';
-  const paint = () => { tr.style.transform = 'translateX(-' + k * 100 + '%)'; cnt.textContent = (k + 1) + ' / ' + phs.length; };
-  prev.addEventListener('click', () => { k = (k - 1 + phs.length) % phs.length; paint(); sfx.tick(); });
-  next.addEventListener('click', () => { k = (k + 1) % phs.length; paint(); sfx.tick(); });
-  nav2.append(prev, cnt, next); box.appendChild(nav2); paint();
+const tr = $('.dphotos-track', box), phs = $$('.dphoto', box);
+if (phs.length < 2) return;
+let k = 0;
+const nav2 = document.createElement('div'); nav2.className = 'dphotos-nav';
+const prev = document.createElement('button'); prev.type = 'button'; prev.className = 'dp-btn';
+prev.setAttribute('aria-label', 'Предыдущее фото');
+prev.innerHTML = '<svg viewBox="0 0 24 24"><use href="#i-left"/></svg>';
+const next = document.createElement('button'); next.type = 'button'; next.className = 'dp-btn';
+next.setAttribute('aria-label', 'Следующее фото');
+next.innerHTML = '<svg viewBox="0 0 24 24"><use href="#i-right"/></svg>';
+const cnt = document.createElement('span'); cnt.className = 'dp-count';
+const paint = () => { tr.style.transform = 'translateX(-' + k * 100 + '%)'; cnt.textContent = (k + 1) + ' / ' + phs.length; };
+prev.addEventListener('click', () => { k = (k - 1 + phs.length) % phs.length; paint(); sfx.tick(); });
+next.addEventListener('click', () => { k = (k + 1) % phs.length; paint(); sfx.tick(); });
+nav2.append(prev, cnt, next); box.appendChild(nav2); paint();
 });
-
 /* ---------- FAQ ---------- */
 $$('.faq-item').forEach(item => {
-  const q = $('.faq-q', item);
-  q.addEventListener('click', () => {
-    const wasOpen = item.classList.contains('open');
-    $$('.faq-item.open').forEach(o => {
-      o.classList.remove('open');
-      $('.faq-q', o).setAttribute('aria-expanded','false');
-    });
-    if (!wasOpen){ item.classList.add('open'); q.setAttribute('aria-expanded','true'); sfx.tick(); }
-  });
+const q = $('.faq-q', item);
+q.addEventListener('click', () => {
+const wasOpen = item.classList.contains('open');
+$$('.faq-item.open').forEach(o => {
+o.classList.remove('open');
+$('.faq-q', o).setAttribute('aria-expanded','false');
 });
-
+if (!wasOpen){ item.classList.add('open'); q.setAttribute('aria-expanded','true'); sfx.tick(); }
+});
+});
 /* ---------- форма ---------- */
 const form = $('#bookForm'), formCard = $('#formCard');
 const F = {
-  parent:$('#fParent'), child:$('#fChild'), contact:$('#fContact'),
-  kind:$('#fContactKind'), format:$('#fFormat'), comment:$('#fComment')
+parent:$('#fParent'), child:$('#fChild'), contact:$('#fContact'),
+kind:$('#fContactKind'), format:$('#fFormat'), comment:$('#fComment')
 };
 function setInvalid(input, bad){ input.closest('.field').classList.toggle('invalid', bad); }
 [F.parent, F.contact].forEach(i => i.addEventListener('input', () => setInvalid(i, false)));
 function buildMsg(){
-  const subjTxt = [...subj].map(k => k === 'math' ? 'математика' : 'русский язык').join(' + ');
-  const tags = [];
-  for (const c of [1,2,3,4]) diagSel[c].forEach(t => tags.push(t + ' (' + c + ' кл)'));
-  const lines = ['Здравствуйте, Анастасия! Хочу записать ребёнка на бесплатную диагностику.', '',
-    'Родитель: ' + F.parent.value.trim()];
-  lines.push(F.child.value.trim()
-    ? 'Ребёнок: ' + F.child.value.trim() + ', ' + fClass.value + ' класс'
-    : 'Класс: ' + fClass.value);
-  lines.push('Предметы: ' + subjTxt, 'Формат: ' + F.format.value);
-  if (tags.length) lines.push('Что даётся трудно: ' + tags.join(', '));
-  if (F.comment.value.trim()) lines.push('Комментарий: ' + F.comment.value.trim());
-  lines.push('Связь: ' + F.kind.value + ' — ' + F.contact.value.trim());
-  return lines.join('\n');
+const subjTxt = [...subj].map(k => k === 'math' ? 'математика' : 'русский язык').join(' + ');
+const tags = [];
+for (const c of [0,1,2,3,4]) diagSel[c].forEach(t => tags.push(t + ' (' + clsLabel(c) + ')'));
+const clsTxt = fClass.value === '0' ? 'дошкольник, подготовка к школе' : fClass.value + ' класс';
+const lines = ['Здравствуйте, Анастасия Александровна! Хочу записать ребёнка на диагностику (30 минут, 500 ₽).', '',
+'Родитель: ' + F.parent.value.trim()];
+lines.push(F.child.value.trim()
+? 'Ребёнок: ' + F.child.value.trim() + ', ' + clsTxt
+: (fClass.value === '0' ? 'Дошкольник: подготовка к школе' : 'Класс: ' + fClass.value));
+lines.push('Предметы: ' + subjTxt, 'Формат: ' + F.format.value);
+if (tags.length) lines.push('Что даётся трудно: ' + tags.join(', '));
+if (F.comment.value.trim()) lines.push('Комментарий: ' + F.comment.value.trim());
+lines.push('Связь: ' + F.kind.value + ' — ' + F.contact.value.trim());
+return lines.join('\n');
 }
 form.addEventListener('submit', e => {
-  e.preventDefault();
-  let ok = true;
-  if (!F.parent.value.trim()){ setInvalid(F.parent, true); ok = false; }
-  if (!F.contact.value.trim()){ setInvalid(F.contact, true); ok = false; }
-  if (!ok){ const bad = $('.field.invalid input', form); if (bad) bad.focus(); return; }
-  $('#msgPreview').textContent = buildMsg();
-  formCard.classList.add('sent');
-  sfx.chime();
+e.preventDefault();
+let ok = true;
+if (!F.parent.value.trim()){ setInvalid(F.parent, true); ok = false; }
+if (!F.contact.value.trim()){ setInvalid(F.contact, true); ok = false; }
+if (!ok){ const bad = $('.field.invalid input', form); if (bad) bad.focus(); return; }
+$('#msgPreview').textContent = buildMsg();
+formCard.classList.add('sent');
+sfx.chime();
 });
 $('#resetFormBtn').addEventListener('click', () => formCard.classList.remove('sent'));
 function copyText(txt, btn, done){
-  const label = $('span', btn) || btn, orig = label.textContent;
-  let finished = false;
-  const finish = ok => {
-    if (finished) return; finished = true;
-    label.textContent = ok ? done : 'Не вышло — выделите вручную';
-    btn.classList.toggle('copied', ok);
-    setTimeout(() => { label.textContent = orig; btn.classList.remove('copied'); }, 2200);
-    if (ok) sfx.tick();
-  };
-  const fallback = () => {
-    try {
-      const ta = document.createElement('textarea');
-      ta.value = txt; ta.style.cssText = 'position:fixed;opacity:0';
-      document.body.appendChild(ta); ta.select();
-      const ok = document.execCommand('copy'); ta.remove(); finish(ok);
-    } catch(err){ finish(false); }
-  };
-  if (navigator.clipboard && navigator.clipboard.writeText)
-    navigator.clipboard.writeText(txt).then(() => finish(true), fallback);
-  else fallback();
+const label = $('span', btn) || btn, orig = label.textContent;
+let finished = false;
+const finish = ok => {
+if (finished) return; finished = true;
+label.textContent = ok ? done : 'Не вышло — выделите вручную';
+btn.classList.toggle('copied', ok);
+setTimeout(() => { label.textContent = orig; btn.classList.remove('copied'); }, 2200);
+if (ok) sfx.tick();
+};
+const fallback = () => {
+try {
+const ta = document.createElement('textarea');
+ta.value = txt; ta.style.cssText = 'position:fixed;opacity:0';
+document.body.appendChild(ta); ta.select();
+const ok = document.execCommand('copy'); ta.remove(); finish(ok);
+} catch(err){ finish(false); }
+};
+if (navigator.clipboard && navigator.clipboard.writeText)
+navigator.clipboard.writeText(txt).then(() => finish(true), fallback);
+else fallback();
 }
 $('#copyMsgBtn').addEventListener('click', e => copyText($('#msgPreview').textContent, e.currentTarget, 'Скопировано ✓'));
 $('#copyLink').addEventListener('click', e => copyText(location.href, e.currentTarget, 'Ссылка скопирована ✓'));
 const toast = $('#toast'); let toastT = null;
 function showToast(msg){
-  toast.textContent = msg; toast.classList.add('show');
-  clearTimeout(toastT); toastT = setTimeout(() => toast.classList.remove('show'), 3400);
+toast.textContent = msg; toast.classList.add('show');
+clearTimeout(toastT); toastT = setTimeout(() => toast.classList.remove('show'), 3400);
 }
 const logo = $('#logoMark'); let clicks = 0, clickT = null;
 logo.addEventListener('click', () => {
-  clicks++; clearTimeout(clickT); clickT = setTimeout(() => clicks = 0, 1600);
-  if (clicks >= 5){
-    clicks = 0;
-    logo.classList.add('party'); setTimeout(() => logo.classList.remove('party'), 900);
-    showToast('Настя, ты умница! У тебя всё получится ✨');
-    sfx.fanfare();
-  }
+clicks++; clearTimeout(clickT); clickT = setTimeout(() => clicks = 0, 1600);
+if (clicks >= 5){
+clicks = 0;
+logo.classList.add('party'); setTimeout(() => logo.classList.remove('party'), 900);
+showToast('Анастасия, ты умница! У тебя всё получится ✨');
+sfx.fanfare();
+}
 });
-
 /* ---------- СНЕГ ---------- */
 const cv = $('#snowCanvas'), sc = cv.getContext('2d');
 let flakes = [], SW = 0, SH = 0, snowRAF = null, lastT = 0;
 function snowSize(){
-  SW = innerWidth; SH = innerHeight;
-  const dpr = Math.min(devicePixelRatio || 1, 2);
-  cv.width = SW * dpr; cv.height = SH * dpr;
-  cv.style.width = SW + 'px'; cv.style.height = SH + 'px';
-  sc.setTransform(dpr, 0, 0, dpr, 0, 0);
+SW = innerWidth; SH = innerHeight;
+const dpr = Math.min(devicePixelRatio || 1, 2);
+cv.width = SW * dpr; cv.height = SH * dpr;
+cv.style.width = SW + 'px'; cv.style.height = SH + 'px';
+sc.setTransform(dpr, 0, 0, dpr, 0, 0);
 }
 function snowInit(){
-  snowSize();
-  const n = Math.min(85, Math.round(SW / 16));
-  flakes = Array.from({ length:n }, () => ({
-    bx: Math.random() * SW, y: Math.random() * SH,
-    r: .8 + Math.random() * 2.3, s: 14 + Math.random() * 26,
-    amp: 8 + Math.random() * 20, ph: Math.random() * Math.PI * 2,
-    tw: Math.random() < .16
-  }));
+snowSize();
+const n = Math.min(85, Math.round(SW / 16));
+flakes = Array.from({ length:n }, () => ({
+bx: Math.random() * SW, y: Math.random() * SH,
+r: .8 + Math.random() * 2.3, s: 14 + Math.random() * 26,
+amp: 8 + Math.random() * 20, ph: Math.random() * Math.PI * 2,
+tw: Math.random() < .16
+}));
 }
 function snowDraw(t){
-  sc.clearRect(0, 0, SW, SH);
-  const dt = Math.min(.05, (t - lastT) / 1000 || 0); lastT = t;
-  for (const f of flakes){
-    f.y += f.s * dt;
-    if (f.y > SH + 6){ f.y = -6; f.bx = Math.random() * SW; }
-    const x = f.bx + Math.sin(t * .00045 + f.ph) * f.amp;
-    const twk = f.tw ? (Math.sin(t * .002 + f.ph) + 1) / 2 : 0;
-    sc.globalAlpha = f.tw ? .25 + .6 * twk : .55;
-    sc.fillStyle = '#FFFFFF';
-    if (f.tw && twk > .72){
-      sc.strokeStyle = '#FFFFFF'; sc.lineWidth = 1;
-      const r = f.r * 2.4;
-      sc.beginPath();
-      sc.moveTo(x - r, f.y); sc.lineTo(x + r, f.y);
-      sc.moveTo(x, f.y - r); sc.lineTo(x, f.y + r);
-      sc.stroke();
-    } else {
-      sc.beginPath(); sc.arc(x, f.y, f.r, 0, 6.283); sc.fill();
-    }
-  }
-  sc.globalAlpha = 1;
-  snowRAF = requestAnimationFrame(snowDraw);
+sc.clearRect(0, 0, SW, SH);
+const dt = Math.min(.05, (t - lastT) / 1000 || 0); lastT = t;
+for (const f of flakes){
+f.y += f.s * dt;
+if (f.y > SH + 6){ f.y = -6; f.bx = Math.random() * SW; }
+const x = f.bx + Math.sin(t * .00045 + f.ph) * f.amp;
+const twk = f.tw ? (Math.sin(t * .002 + f.ph) + 1) / 2 : 0;
+sc.globalAlpha = f.tw ? .25 + .6 * twk : .55;
+sc.fillStyle = '#FFFFFF';
+if (f.tw && twk > .72){
+sc.strokeStyle = '#FFFFFF'; sc.lineWidth = 1;
+const r = f.r * 2.4;
+sc.beginPath();
+sc.moveTo(x - r, f.y); sc.lineTo(x + r, f.y);
+sc.moveTo(x, f.y - r); sc.lineTo(x, f.y + r);
+sc.stroke();
+} else {
+sc.beginPath(); sc.arc(x, f.y, f.r, 0, 6.283); sc.fill();
+}
+}
+sc.globalAlpha = 1;
+snowRAF = requestAnimationFrame(snowDraw);
 }
 function snowStart(){ if (!snowRAF && !reduced){ lastT = performance.now(); snowRAF = requestAnimationFrame(snowDraw); } }
 function snowStop(){ if (snowRAF){ cancelAnimationFrame(snowRAF); snowRAF = null; } }
 snowInit();
 if (reduced){
-  sc.globalAlpha = .5; sc.fillStyle = '#fff';
-  flakes.slice(0, 30).forEach(f => { sc.beginPath(); sc.arc(f.bx, f.y, f.r, 0, 6.283); sc.fill(); });
-  sc.globalAlpha = 1;
+sc.globalAlpha = .5; sc.fillStyle = '#fff';
+flakes.slice(0, 30).forEach(f => { sc.beginPath(); sc.arc(f.bx, f.y, f.r, 0, 6.283); sc.fill(); });
+sc.globalAlpha = 1;
 } else snowStart();
 addEventListener('resize', () => { snowInit(); if (reduced) snowStop(); });
-
 /* ---------- ГИРЛЯНДА ---------- */
 const NS = 'http://www.w3.org/2000/svg';
 const gsvg = $('#garlandSvg');
@@ -1958,27 +2004,26 @@ gsvg.appendChild(wire);
 const BULBS = 15, NOTES = [523.25, 587.33, 659.25, 698.46, 783.99, 880, 987.77, 1046.5];
 const L = wire.getTotalLength();
 for (let i = 0; i < BULBS; i++){
-  const p = wire.getPointAtLength(L * (i + .5) / BULBS);
-  const g = document.createElementNS(NS, 'g');
-  g.setAttribute('class', 'bulb');
-  g.setAttribute('transform', 'translate(' + p.x + ',' + (p.y + 7) + ')');
-  const cap = document.createElementNS(NS, 'rect');
-  cap.setAttribute('x', -2); cap.setAttribute('y', -8); cap.setAttribute('width', 4); cap.setAttribute('height', 5);
-  cap.setAttribute('rx', 1); cap.setAttribute('fill', '#2A3F35');
-  const halo = document.createElementNS(NS, 'circle');
-  halo.setAttribute('class', 'halo'); halo.setAttribute('r', 8);
-  const core = document.createElementNS(NS, 'circle');
-  core.setAttribute('class', 'core'); core.setAttribute('r', 4);
-  const delay = (-i * .7) + 's';
-  halo.style.animationDelay = delay; core.style.animationDelay = delay;
-  g.append(cap, halo, core);
-  g.addEventListener('click', () => {
-    sfx.bell(NOTES[i % NOTES.length]); sfx.crunch();
-    g.classList.remove('flash'); void g.getBoundingClientRect(); g.classList.add('flash');
-  });
-  gsvg.appendChild(g);
+const p = wire.getPointAtLength(L * (i + .5) / BULBS);
+const g = document.createElementNS(NS, 'g');
+g.setAttribute('class', 'bulb');
+g.setAttribute('transform', 'translate(' + p.x + ',' + (p.y + 7) + ')');
+const cap = document.createElementNS(NS, 'rect');
+cap.setAttribute('x', -2); cap.setAttribute('y', -8); cap.setAttribute('width', 4); cap.setAttribute('height', 5);
+cap.setAttribute('rx', 1); cap.setAttribute('fill', '#2A3F35');
+const halo = document.createElementNS(NS, 'circle');
+halo.setAttribute('class', 'halo'); halo.setAttribute('r', 8);
+const core = document.createElementNS(NS, 'circle');
+core.setAttribute('class', 'core'); core.setAttribute('r', 4);
+const delay = (-i * .7) + 's';
+halo.style.animationDelay = delay; core.style.animationDelay = delay;
+g.append(cap, halo, core);
+g.addEventListener('click', () => {
+sfx.bell(NOTES[i % NOTES.length]); sfx.crunch();
+g.classList.remove('flash'); void g.getBoundingClientRect(); g.classList.add('flash');
+});
+gsvg.appendChild(g);
 }
-
 /* ---------- ЗАСНЕЖЕННЫЙ ЛЕС ---------- */
 const fsvg = $('#forestSvg');
 let seed = 7;
@@ -1991,48 +2036,46 @@ moon.setAttribute('cx', 1050); moon.setAttribute('cy', 42); moon.setAttribute('r
 moon.setAttribute('fill', '#FFF7DC');
 fsvg.append(moonHalo, moon);
 for (let i = 0; i < 14; i++){
-  const st = document.createElementNS(NS, 'circle');
-  st.setAttribute('class', 'fstar');
-  st.setAttribute('cx', rnd() * 1200); st.setAttribute('cy', rnd() * 70);
-  st.setAttribute('r', .8 + rnd() * 1.4); st.setAttribute('fill', '#FFF7DC');
-  st.style.animationDelay = (-rnd() * 3) + 's';
-  fsvg.appendChild(st);
+const st = document.createElementNS(NS, 'circle');
+st.setAttribute('class', 'fstar');
+st.setAttribute('cx', rnd() * 1200); st.setAttribute('cy', rnd() * 70);
+st.setAttribute('r', .8 + rnd() * 1.4); st.setAttribute('fill', '#FFF7DC');
+st.style.animationDelay = (-rnd() * 3) + 's';
+fsvg.appendChild(st);
 }
 function fir(x, base, h, color, snow){
-  const g = document.createElementNS(NS, 'g');
-  const w = h * .62;
-  const trunk = document.createElementNS(NS, 'rect');
-  trunk.setAttribute('x', x - 3); trunk.setAttribute('y', base - 8);
-  trunk.setAttribute('width', 6); trunk.setAttribute('height', 10); trunk.setAttribute('fill', '#3A2A1E');
-  g.appendChild(trunk);
-  for (let t = 0; t < 3; t++){
-    const ty = base - 6 - t * h * .28, tw = w * (1 - t * .26), th = h * .42;
-    const p = document.createElementNS(NS, 'path');
-    p.setAttribute('d', 'M' + x + ' ' + (ty - th) + ' L' + (x - tw / 2) + ' ' + ty + ' L' + (x + tw / 2) + ' ' + ty + ' Z');
-    p.setAttribute('fill', color);
-    g.appendChild(p);
-    if (snow){
-      const s = document.createElementNS(NS, 'path');
-      s.setAttribute('d', 'M' + (x - tw * .3) + ' ' + (ty - th * .42) + ' L' + x + ' ' + (ty - th) + ' L' + (x + tw * .3) + ' ' + (ty - th * .42));
-      s.setAttribute('fill', 'none'); s.setAttribute('stroke', '#FFFFFF');
-      s.setAttribute('stroke-width', 3); s.setAttribute('stroke-linecap', 'round'); s.setAttribute('opacity', '.85');
-      g.appendChild(s);
-    }
-  }
-  fsvg.appendChild(g);
+const g = document.createElementNS(NS, 'g');
+const w = h * .62;
+const trunk = document.createElementNS(NS, 'rect');
+trunk.setAttribute('x', x - 3); trunk.setAttribute('y', base - 8);
+trunk.setAttribute('width', 6); trunk.setAttribute('height', 10); trunk.setAttribute('fill', '#3A2A1E');
+g.appendChild(trunk);
+for (let t = 0; t < 3; t++){
+const ty = base - 6 - t * h * .28, tw = w * (1 - t * .26), th = h * .42;
+const p = document.createElementNS(NS, 'path');
+p.setAttribute('d', 'M' + x + ' ' + (ty - th) + ' L' + (x - tw / 2) + ' ' + ty + ' L' + (x + tw / 2) + ' ' + ty + ' Z');
+p.setAttribute('fill', color);
+g.appendChild(p);
+if (snow){
+const s = document.createElementNS(NS, 'path');
+s.setAttribute('d', 'M' + (x - tw * .3) + ' ' + (ty - th * .42) + ' L' + x + ' ' + (ty - th) + ' L' + (x + tw * .3) + ' ' + (ty - th * .42));
+s.setAttribute('fill', 'none'); s.setAttribute('stroke', '#FFFFFF');
+s.setAttribute('stroke-width', 3); s.setAttribute('stroke-linecap', 'round'); s.setAttribute('opacity', '.85');
+g.appendChild(s);
 }
-[[16, 46, 72, '#9FC4DC', .55, 150, false], [13, 62, 102, '#2E6B52', .92, 158, true], [9, 88, 138, '#123B2C', 1, 170, true]]
-.forEach(([n, hmin, hmax, color, op, base, snow]) => {
-  for (let i = 0; i < n; i++){
-    const x = (i + .3 + rnd() * .5) * (1200 / n);
-    fir(x, base, hmin + rnd() * (hmax - hmin), color, snow);
-  }
+}
+fsvg.appendChild(g);
+}
+[[16, 46, 72, '#9FC4DC', 150, false], [13, 62, 102, '#2E6B52', 158, true], [9, 88, 138, '#123B2C', 170, true]]
+.forEach(([n, hmin, hmax, color, base, snow]) => {
+for (let i = 0; i < n; i++){
+const x = (i + .3 + rnd() * .5) * (1200 / n);
+fir(x, base, hmin + rnd() * (hmax - hmin), color, snow);
+}
 });
-fsvg.setAttribute('opacity', '1');
-$$('.forest g').forEach(g => {});
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden){ snowStop(); stopBells(); }
-  else { snowStart(); startBells(); }
+if (document.hidden){ snowStop(); stopBells(); }
+else { snowStart(); startBells(); }
 });
 })();
 </script>
