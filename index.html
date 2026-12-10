@@ -1449,25 +1449,27 @@ $('#year').textContent = new Date().getFullYear();
 $('#heroDate').textContent = new Date().toLocaleDateString('ru-RU', { day:'numeric', month:'long' });
 const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>';
 $$('.rev-stars[data-stars]').forEach(el => { el.innerHTML = STAR.repeat(+el.dataset.stars || 5); });
-/* быстрые контакты: мессенджеры и телефон */
+/* ---------- быстрые контакты и Метрика ---------- */
+function goal(name){ if (METRIKA_ID > 0 && window.ym) window.ym(METRIKA_ID, 'reachGoal', name); }
 (function(){
-const box = $('#quickContacts'); if (!box) return;
-const mk = (href, label, icon, external) => {
+const box = document.getElementById('quickContacts');
+if (!box) return;
+box.innerHTML = '';
+const add = (href, label, icon, ext) => {
 const a = document.createElement('a');
 a.className = 'btn'; a.href = href;
-if (external){ a.target = '_blank'; a.rel = 'noopener'; }
+if (ext){ a.target = '_blank'; a.rel = 'noopener'; }
 a.innerHTML = '<svg viewBox="0 0 24 24"><use href="#' + icon + '"/></svg>' + label;
 a.addEventListener('click', () => goal('contact_click'));
 box.appendChild(a);
 };
-if (CONTACTS.max) mk(CONTACTS.max, 'MAX', 'i-chat', true);
-if (CONTACTS.telegram) mk('https://t.me/' + CONTACTS.telegram.replace(/^@/,''), 'Telegram', 'i-send', true);
-if (CONTACTS.whatsapp) mk('https://wa.me/' + CONTACTS.whatsapp.replace(/\D/g,''), 'WhatsApp', 'i-chat', true);
-if (CONTACTS.phone) mk('tel:' + CONTACTS.phone.replace(/[^\d+]/g,''), CONTACTS.phone, 'i-phone', false);
+if (CONTACTS.max)      add(CONTACTS.max, 'MAX', 'i-chat', true);
+if (CONTACTS.telegram) add('https://t.me/' + CONTACTS.telegram.replace(/^@/,''), 'Telegram', 'i-send', true);
+if (CONTACTS.whatsapp) add('https://wa.me/' + CONTACTS.whatsapp.replace(/\D/g,''), 'WhatsApp', 'i-chat', true);
+if (CONTACTS.phone)    add('tel:' + CONTACTS.phone.replace(/[^\d+]/g,''), CONTACTS.phone, 'i-phone', false);
 })();
-$('#mailBtn').addEventListener('click', () => goal('contact_click'));
-/* Метрика */
-function goal(name){ if (METRIKA_ID > 0 && window.ym) window.ym(METRIKA_ID, 'reachGoal', name); }
+const mailBtn = document.getElementById('mailBtn');
+if (mailBtn) mailBtn.addEventListener('click', () => goal('contact_click'));
 if (METRIKA_ID > 0){
 window.ym = window.ym || function(){ (window.ym.a = window.ym.a || []).push(arguments); };
 window.ym.l = Date.now();
